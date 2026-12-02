@@ -271,9 +271,15 @@ html.no-preload #preloader { display: none; }
 html.js:not(.no-preload) [data-split-lcp] { opacity: 1; animation: none; }
 
 /* Phones skip the SVG ink/grain filters (turbulence is costly to raster
-   on slow CPUs and the texture is barely visible at that size) */
+   on slow CPUs and the texture is barely visible at that size) and the
+   multiply blend of the decorative stamps (a costly compositing layer).
+   Sections marked .cv-phone are not styled, laid out or painted until
+   they near the viewport; MotionManager re-measures scroll triggers when
+   one renders and its height changes. */
 @media (max-width: 767px) {
   svg [filter] { filter: none; }
+  .mix-blend-multiply { mix-blend-mode: normal; }
+  .cv-phone { content-visibility: auto; contain-intrinsic-size: auto 900px; }
 }
 
 /* ------------------------------------------------------------------

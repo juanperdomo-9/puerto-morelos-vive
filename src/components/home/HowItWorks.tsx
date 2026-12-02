@@ -213,7 +213,7 @@ export function HowItWorks() {
   );
 
   return (
-    <section ref={root} id="como-funciona" className="relative scroll-mt-24 overflow-hidden motion-safe:lg:h-svh">
+    <section ref={root} id="como-funciona" className="cv-phone relative scroll-mt-24 overflow-hidden motion-safe:lg:h-svh">
       <div className="wrap grid h-full gap-12 py-20 motion-safe:lg:grid-cols-[1fr_minmax(400px,500px)] motion-safe:lg:items-center motion-safe:lg:py-0">
         <div>
           <h2 data-split className="mb-10 font-display text-[clamp(38px,4.4vw,64px)] leading-none">{t("title")}</h2>

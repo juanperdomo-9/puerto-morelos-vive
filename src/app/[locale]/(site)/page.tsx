@@ -122,7 +122,7 @@ export default async function HomePage() {
 
       {/* --------------------------------------------------------- Featured */}
       {featured.length > 0 && (
-        <section className="wrap pb-24">
+        <section className="cv-phone wrap pb-24">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <div>
               <p data-reveal className="eyebrow text-coral-deep">{t("featured.kicker")}</p>
@@ -143,7 +143,7 @@ export default async function HomePage() {
       )}
 
       {/* ----------------------------------------------------------- Number */}
-      <section className="relative overflow-hidden border-y border-dashed border-ink/30 py-20 lg:py-28">
+      <section className="cv-phone relative overflow-hidden border-y border-dashed border-ink/30 py-20 lg:py-28">
         <Guilloche className="pointer-events-none absolute left-1/2 top-1/2 w-[760px] -translate-x-1/2 -translate-y-1/2 text-sun opacity-25" />
         <div className="wrap relative grid gap-6 text-center">
           <p data-reveal className="eyebrow text-coral-deep">{t("number.kicker")}</p>
@@ -164,7 +164,7 @@ export default async function HomePage() {
       </section>
 
       {/* -------------------------------------------------------------- FAQ */}
-      <section className="wrap grid gap-10 py-20 lg:grid-cols-[1fr_1.6fr] lg:py-28">
+      <section className="cv-phone wrap grid gap-10 py-20 lg:grid-cols-[1fr_1.6fr] lg:py-28">
         <h2 data-split className="font-display text-[clamp(38px,4.4vw,56px)] leading-none">{t("faq.title")}</h2>
         <div className="border-t border-ink/20">
           {(t.raw("faq.items") as FaqItem[]).map((item, i) => (
@@ -182,7 +182,7 @@ export default async function HomePage() {
       </section>
 
       {/* ------------------------------------------------------- Join band */}
-      <section data-theme="dark" className="relative overflow-hidden bg-ink py-20 text-paper lg:py-28">
+      <section data-theme="dark" className="cv-phone relative overflow-hidden bg-ink py-20 text-paper lg:py-28">
         <Guilloche className="pointer-events-none absolute -right-32 -top-32 w-[560px] text-sun opacity-[0.08]" />
         <div className="wrap relative grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]">
           <h2 data-split className="font-display text-[clamp(38px,5.4vw,72px)] leading-[0.98]">

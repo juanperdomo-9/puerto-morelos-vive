@@ -41,7 +41,18 @@ export function MotionManager() {
       start();
     }
 
+    // Phones render .cv-phone sections lazily (content-visibility): when one
+    // renders and its height changes, every trigger below it moved, so re-measure
+    let frame = 0;
+    const deferred = new ResizeObserver(() => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => ScrollTrigger.refresh());
+    });
+    if (matchMedia("(max-width: 767px)").matches) document.querySelectorAll(".cv-phone").forEach((el) => deferred.observe(el));
+
     return () => {
+      deferred.disconnect();
+      cancelAnimationFrame(frame);
       window.removeEventListener(PRELOADED_EVENT, start);
       ctx.revert();
       // Re-arm reveals so a re-run (e.g. React Strict Mode) animates again

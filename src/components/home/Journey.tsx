@@ -164,7 +164,7 @@ export function Journey({ stops, zones }: { stops: JourneyStop[]; zones: string 
   );
 
   return (
-    <section ref={root} aria-labelledby="journey-title" className="relative overflow-hidden bg-paper motion-safe:lg:h-svh">
+    <section ref={root} aria-labelledby="journey-title" className="cv-phone relative overflow-hidden bg-paper motion-safe:lg:h-svh">
       <div
         ref={track}
         onClick={ink}
