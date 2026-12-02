@@ -182,9 +182,6 @@ export function Journey({ stops, zones }: { stops: JourneyStop[]; zones: string 
         {/* Sea below the coast */}
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-[24%] bg-[repeating-linear-gradient(170deg,rgb(30_154_160/0.10)_0_2px,transparent_2px_14px)] motion-safe:lg:block" />
 
-        {/* Vertical route for small screens */}
-        <span aria-hidden="true" data-vroute className="absolute left-[34px] top-[340px] bottom-20 w-[3px] origin-top bg-coral motion-safe:lg:hidden" />
-
         <header className="relative max-w-xl motion-safe:lg:w-[44vw] motion-safe:lg:max-w-none motion-safe:lg:shrink-0 motion-safe:lg:pl-[max(40px,calc((100vw-1280px)/2+40px))] motion-safe:lg:pr-16">
           <p className="eyebrow text-coral-deep">{t("kicker")}</p>
           <h2 id="journey-title" className="mt-4 font-display text-[clamp(40px,5vw,76px)] leading-[0.95]">{t("title")}</h2>
@@ -196,55 +193,60 @@ export function Journey({ stops, zones }: { stops: JourneyStop[]; zones: string 
           </p>
         </header>
 
-        {stops.map((stop, i) => {
-          const done = stamped.includes(stop.slug);
-          return (
-            <article key={stop.slug} data-stop className="relative grid gap-6 pl-16 motion-safe:lg:h-full motion-safe:lg:w-[62vw] motion-safe:lg:shrink-0 motion-safe:lg:place-content-center motion-safe:lg:pl-0 motion-safe:lg:max-w-[760px] motion-safe:lg:px-10">
-              {/* Giant outlined town name, like a map label */}
-              <span aria-hidden="true" className="pointer-events-none absolute left-6 top-[9vh] hidden whitespace-nowrap font-display text-[13vw] leading-none text-transparent [-webkit-text-stroke:1.5px_rgb(20_33_61/0.09)] motion-safe:lg:block">
-                {stop.name}
-              </span>
-              <div className="flex items-center gap-6">
-                {/* The stamp art sits under a text-less button, so the button's
-                    accessible name is just "Stamp <town>" */}
-                <div
-                  className={`group relative -ml-16 w-24 shrink-0 transition-colors duration-500 motion-safe:lg:ml-0 motion-safe:lg:w-44 ${done ? INKS[i % INKS.length] : "text-ink/25 hover:text-ink/50"}`}
-                  style={{ rotate: `${[-8, 6, -4, 9][i % 4]}deg` }}
-                >
-                  <Stamp id={`journey-${stop.slug}`} text={`${stop.name.toUpperCase()} · `} emblem={stop.emblem} shape={SHAPES[i % SHAPES.length]} />
-                  <button
-                    type="button"
-                    onClick={(e) => stamp(stop.slug, e.currentTarget.parentElement!)}
-                    aria-pressed={done}
-                    aria-label={done ? t("stamped", { city: stop.name }) : t("stampIt", { city: stop.name })}
-                    className="absolute inset-0 rounded-full"
-                  />
+        {/* Stops; on desktop the wrapper dissolves so they line up along the track */}
+        <div className="relative flex flex-col gap-16 motion-safe:lg:contents">
+          {/* Vertical route for small screens: from the first stamp to the last, whatever the intro's length */}
+          <span aria-hidden="true" data-vroute className="absolute left-[18px] top-10 bottom-10 w-[3px] origin-top bg-coral motion-safe:lg:hidden" />
+          {stops.map((stop, i) => {
+            const done = stamped.includes(stop.slug);
+            return (
+              <article key={stop.slug} data-stop className="relative grid gap-6 pl-16 motion-safe:lg:h-full motion-safe:lg:w-[62vw] motion-safe:lg:shrink-0 motion-safe:lg:place-content-center motion-safe:lg:pl-0 motion-safe:lg:max-w-[760px] motion-safe:lg:px-10">
+                {/* Giant outlined town name, like a map label */}
+                <span aria-hidden="true" className="pointer-events-none absolute left-6 top-[9vh] hidden whitespace-nowrap font-display text-[13vw] leading-none text-transparent [-webkit-text-stroke:1.5px_rgb(20_33_61/0.09)] motion-safe:lg:block">
+                  {stop.name}
+                </span>
+                <div className="flex items-center gap-6">
+                  {/* The stamp art sits under a text-less button, so the button's
+                      accessible name is just "Stamp <town>" */}
+                  <div
+                    className={`group relative -ml-16 w-24 shrink-0 transition-colors duration-500 motion-safe:lg:ml-0 motion-safe:lg:w-44 ${done ? INKS[i % INKS.length] : "text-ink/25 hover:text-ink/50"}`}
+                    style={{ rotate: `${[-8, 6, -4, 9][i % 4]}deg` }}
+                  >
+                    <Stamp id={`journey-${stop.slug}`} text={`${stop.name.toUpperCase()} · `} emblem={stop.emblem} shape={SHAPES[i % SHAPES.length]} />
+                    <button
+                      type="button"
+                      onClick={(e) => stamp(stop.slug, e.currentTarget.parentElement!)}
+                      aria-pressed={done}
+                      aria-label={done ? t("stamped", { city: stop.name }) : t("stampIt", { city: stop.name })}
+                      className="absolute inset-0 rounded-full"
+                    />
+                  </div>
+                  <div>
+                    <p className="eyebrow text-muted">{String(i + 1).padStart(2, "0")}</p>
+                    <h3 className="font-display text-[clamp(32px,3.4vw,52px)] leading-none">{stop.name}</h3>
+                    <p className="mt-1 text-sm text-muted">{t("places", { count: stop.restaurants.length })}</p>
+                  </div>
                 </div>
-                <div>
-                  <p className="eyebrow text-muted">{String(i + 1).padStart(2, "0")}</p>
-                  <h3 className="font-display text-[clamp(32px,3.4vw,52px)] leading-none">{stop.name}</h3>
-                  <p className="mt-1 text-sm text-muted">{t("places", { count: stop.restaurants.length })}</p>
-                </div>
-              </div>
 
-              {stop.restaurants.length > 0 && (
-                <ul className="flex flex-wrap gap-3 motion-safe:lg:max-w-[520px]">
-                  {stop.restaurants.slice(0, 5).map((r, j) => (
-                    <li key={r.slug} data-fan style={{ rotate: `${[-3, 2, -1.5, 3, -2][j % 5]}deg` }}>
-                      <Link
-                        href={{ pathname: "/comercios/[slug]", params: { slug: r.slug } }}
-                        data-cursor="view"
-                        className="stamp-edge block bg-card text-ink transition-transform duration-300 hover:-translate-y-1 hover:rotate-0"
-                      >
-                        <span className="block px-3 py-2 text-[15px] font-semibold">{r.name}</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </article>
-          );
-        })}
+                {stop.restaurants.length > 0 && (
+                  <ul className="flex flex-wrap gap-3 motion-safe:lg:max-w-[520px]">
+                    {stop.restaurants.slice(0, 5).map((r, j) => (
+                      <li key={r.slug} data-fan style={{ rotate: `${[-3, 2, -1.5, 3, -2][j % 5]}deg` }}>
+                        <Link
+                          href={{ pathname: "/comercios/[slug]", params: { slug: r.slug } }}
+                          data-cursor="view"
+                          className="stamp-edge block bg-card text-ink transition-transform duration-300 hover:-translate-y-1 hover:rotate-0"
+                        >
+                          <span className="block px-3 py-2 text-[15px] font-semibold">{r.name}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </article>
+            );
+          })}
+        </div>
 
         <div aria-hidden="true" className="hidden motion-safe:lg:block motion-safe:lg:w-[18vw] motion-safe:lg:shrink-0" />
 
