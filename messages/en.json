@@ -442,6 +442,7 @@
     "total": "Total",
     "closedTitle": "Online checkout opens very soon",
     "closedText": "In the meantime, message us on WhatsApp and we'll sell you one in person.",
+    "closedTextNoContact": "Very soon you'll be able to buy it right here, in a minute.",
     "closedCta": "Message us on WhatsApp",
     "errors": {
       "required": "Please fill this in.",

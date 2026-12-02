@@ -41,7 +41,7 @@ export default async function BuyPage() {
           ) : (
             <div className="max-w-xl rounded-2xl bg-card p-8">
               <h2 className="font-display text-3xl">{t("closedTitle")}</h2>
-              <p className="mt-3 text-ink-soft">{t("closedText")}</p>
+              <p className="mt-3 text-ink-soft">{settings.contact.whatsapp ? t("closedText") : t("closedTextNoContact")}</p>
               {settings.contact.whatsapp && (
                 <a href={`https://wa.me/${settings.contact.whatsapp}`} target="_blank" rel="noopener noreferrer" className="ticket mt-6">
                   {t("closedCta")}

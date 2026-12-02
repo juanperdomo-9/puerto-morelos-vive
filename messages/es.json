@@ -442,6 +442,7 @@
     "total": "Total",
     "closedTitle": "La compra online se habilita muy pronto",
     "closedText": "Mientras tanto, escríbenos por WhatsApp y te lo vendemos en mano.",
+    "closedTextNoContact": "Muy pronto vas a poder comprarlo aquí mismo, en un minuto.",
     "closedCta": "Escribir por WhatsApp",
     "errors": {
       "required": "Completa este campo.",

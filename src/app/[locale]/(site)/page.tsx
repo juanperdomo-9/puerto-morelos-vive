@@ -108,7 +108,7 @@ export default async function HomePage() {
               <PassportCover className="w-full drop-shadow-[0_40px_50px_rgba(20,33,61,0.35)]" title={t("hero.passportAlt")} />
             </HeroPassport>
             <div data-speed="-0.4" className="pointer-events-none absolute -bottom-10 -left-12 w-32 rotate-[14deg] text-reef opacity-85 mix-blend-multiply">
-              <Stamp id="hero-cun" text="CANCÚN" emblem="ola" shape="square" />
+              <Stamp id="hero-mar" text="MAR CARIBE" emblem="ola" shape="square" />
             </div>
           </div>
         </div>
