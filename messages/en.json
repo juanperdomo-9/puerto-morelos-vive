@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "siteName": "Puerto Morelos Vive!",
+    "defaultTitle": "Puerto Morelos Vive! · Your Riviera Maya discount passport",
+    "description": "One card, ${price} MXN, with perks at {places, plural, one {a hand-picked restaurant} other {hand-picked restaurants}} in {zones}.",
+    "zonesFallback": "the Riviera Maya",
+    "placesTitle": "Partner restaurants",
+    "placesDescription": "The Riviera Maya restaurants we'd send a friend to — one per cuisine in each area, each with perks just for you.",
+    "joinTitle": "List your restaurant",
+    "joinDescription": "Join Puerto Morelos Vive! for free and get visitors from hotels and tour operators. Only one restaurant per cuisine and area.",
+    "buyTitle": "Get your passport",
+    "buyDescription": "Get your discount passport in a minute and receive it on WhatsApp.",
+    "termsTitle": "Terms & conditions",
+    "termsDescription": "Terms of use for the Puerto Morelos Vive! discount passport.",
+    "privacyTitle": "Privacy notice",
+    "privacyDescription": "How Puerto Morelos Vive! handles your personal data.",
+    "placeDescription": "{name} in {city}: {perk} with the Puerto Morelos Vive! passport.",
+    "placeDescriptionNoPerk": "{name} in {city}, one of the hand-picked Puerto Morelos Vive! spots.",
+    "cardTitle": "Your passport",
+    "purchaseTitle": "Your order"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Puerto Morelos Vive!, home",
+    "langSwitch": "{current} {other}, switch language to {lang}",
+    "mainNav": "Main navigation",
+    "mobileNav": "Mobile navigation"
+  },
+  "nav": {
+    "places": "Restaurants",
+    "how": "How it works",
+    "join": "List your restaurant",
+    "buy": "Get it"
+  },
+  "lang": {
+    "es": "Español",
+    "en": "English"
+  },
+  "cursor": {
+    "view": "View",
+    "drag": "Drag",
+    "stamp": "Stamp it!",
+    "free": "It's free",
+    "stampHere": "Stamp"
+  },
+  "preloader": {
+    "label": "Loading your passport",
+    "serial": "Passport No.",
+    "stamp": "Puerto Morelos Vive!"
+  },
+  "hero": {
+    "kicker": "Discount passport · Riviera Maya",
+    "titleA": "Live the Riviera",
+    "titleB": "like a local.",
+    "titleHighlight": "Spend less.",
+    "lead": "One card, ${price} MXN. Inside, {total, plural, =0 {perks} other {up to USD # in perks}} at {places, plural, one {a hand-picked restaurant} other {hand-picked restaurants}} in {zones}. Every time you use one, it gets stamped.",
+    "cta": "Get my passport",
+    "price": "${price} MXN",
+    "secondary": "See the restaurants",
+    "data": {
+      "number": "Passport No.",
+      "zone": "Region",
+      "zoneValue": "Riviera Maya",
+      "valid": "Valid in",
+      "validCount": "{count, plural, one {# town} other {# towns}}",
+      "expires": "Expires",
+      "expiresValue": "Never"
+    },
+    "passportAlt": "Navy Puerto Morelos Vive! passport covered in Riviera Maya ink stamps",
+    "priceUsd": "≈ USD {usd}"
+  },
+  "how": {
+    "title": "How it works",
+    "steps": {
+      "one": {
+        "title": "Get your passport",
+        "text": "Online in a minute, or at your hotel's front desk. The link lands on your WhatsApp."
+      },
+      "two": {
+        "title": "Show it",
+        "text": "At any partner restaurant, open your passport and pick the perk."
+      },
+      "three": {
+        "title": "Get stamped",
+        "text": "Staff confirm it with their PIN. Your passport fills up with stamps — and savings."
+      }
+    },
+    "scene": {
+      "airmail": "Air mail · Via WhatsApp",
+      "to": "To: Ana",
+      "address": "Riviera Maya, Q. Roo",
+      "delivered": "Your passport arrived",
+      "time": "9:14 PM",
+      "passportNo": "No. PMV-7K3QX9",
+      "hello": "Hi, Ana",
+      "perks": "{count} perks available",
+      "perk1": "Free dessert with dinner",
+      "perk2": "2-for-1 margaritas",
+      "perk3": "Free agua fresca",
+      "receiptPlace": "Cocina del Muelle",
+      "receiptTable": "Table 4 · 2 guests",
+      "receiptItem1": "Catch of the day",
+      "receiptItem2": "House ceviche",
+      "receiptItem3": "Key lime pie",
+      "receiptPerk": "Perk: dessert",
+      "receiptTotal": "Total",
+      "stamped": "Stamped · today 9:47 PM"
+    }
+  },
+  "joinBand": {
+    "title": "Run a restaurant?",
+    "titleAccent": "Joining is free.",
+    "points": {
+      "exclusive": "One restaurant per cuisine and area — no direct competition.",
+      "reach": "We send you visitors through hotels and tour operators.",
+      "choose": "You pick the perks: 2-for-1, 10% off, a free dessert… offer more than one if you like."
+    },
+    "cta": "List my restaurant"
+  },
+  "soon": {
+    "kicker": "Coming soon",
+    "title": "This page is getting its stamp",
+    "text": "Everything will be here very soon. In the meantime, head back home.",
+    "back": "Back to home"
+  },
+  "footer": {
+    "tagline": "Hand-picked Riviera Maya spots, each with a perk for you.",
+    "contact": "Contact",
+    "whatsapp": "Message us on WhatsApp",
+    "rights": "© Puerto Morelos Vive!",
+    "madeIn": "Inked in Quintana Roo",
+    "wordmark": "Morelos Vive!",
+    "legalNav": "Legal",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
+  "guide": {
+    "kicker": "Restaurant guide",
+    "title": "Eat like a local",
+    "intro": "We pick just one restaurant per cuisine in each area — the ones we'd send a friend to. Each has perks waiting in your passport.",
+    "filterCity": "Area",
+    "filterCategory": "Cuisine",
+    "all": "All",
+    "allCities": "All",
+    "count": "{count, plural, =0 {No restaurants} one {# restaurant} other {# restaurants}}",
+    "empty": "No restaurants here yet. New places are joining soon.",
+    "soonStamp": "Coming soon",
+    "perk": "Your perk",
+    "morePerks": "+{count} more",
+    "noPerk": "Perk coming soon",
+    "value": "≈ USD {value}",
+    "ctaTitle": "All of these perks fit in one passport.",
+    "cta": "Get my passport",
+    "listTitle": "Partner restaurants"
+  },
+  "place": {
+    "back": "All restaurants",
+    "whyGo": "Why go",
+    "perksTitle": "With your passport",
+    "visa": "Visa",
+    "value": "Approx. value",
+    "validUntil": "Valid until {date}",
+    "noEnd": "No end date",
+    "howToUse": "Show your passport before asking for the bill — staff confirm it with their PIN and it's stamped.",
+    "noOffer": "This restaurant is still preparing its perks. Check back soon.",
+    "visit": "Plan your visit",
+    "address": "Address",
+    "directions": "Get directions",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "photoAlt": "{name}, photo {n}",
+    "cta": "Get my passport",
+    "more": "More in {city}",
+    "moreAll": "More hand-picked restaurants"
+  },
+  "featured": {
+    "kicker": "A few of our picks",
+    "title": "Places we'd send a friend to",
+    "all": "See all restaurants"
+  },
+  "number": {
+    "kicker": "What's in your pocket",
+    "text": "in perks across {count, plural, one {# restaurant} other {# restaurants}}, for ${price} MXN.",
+    "soon": "The first restaurants are signing up. Your passport grows with each one: new perks show up in yours automatically."
+  },
+  "faq": {
+    "title": "Questions, answered",
+    "items": [
+      {
+        "q": "How do I get my passport?",
+        "a": "Buy it online and a link lands on your WhatsApp. That link is your passport — open it at any partner restaurant. Got a card from your hotel? Scan the QR and sign up with your name and WhatsApp."
+      },
+      {
+        "q": "How many perks can I use?",
+        "a": "All of them. With one passport you use each perk at each restaurant once, until you run out. Some restaurants offer more than one."
+      },
+      {
+        "q": "Does it expire?",
+        "a": "No. Your passport runs out when you've used every perk. Each perk does have its own end date, shown in your passport."
+      },
+      {
+        "q": "Can a group use it?",
+        "a": "Yes. Perks apply to the table as described. \"One dessert\" means one dessert; \"10% off dinner\" covers the whole bill."
+      },
+      {
+        "q": "What if I lose the link?",
+        "a": "Message us on WhatsApp with your name and we'll resend it. Your stamps are saved."
+      },
+      {
+        "q": "Do new restaurants get added?",
+        "a": "Yes. When a new restaurant joins, its perks appear in your passport automatically — even if you bought it earlier."
+      }
+    ]
+  },
+  "join": {
+    "kicker": "For restaurants",
+    "title": "More visitors through your door, at no cost",
+    "intro": "Puerto Morelos Vive! is a discount passport that reaches visitors through hotels, tour operators and the local community. You offer one or more perks; we bring people in.",
+    "stepsTitle": "How joining works",
+    "steps": [
+      {
+        "title": "We set you up",
+        "text": "Tell us what you offer and we'll write your listing in English and Spanish."
+      },
+      {
+        "title": "You pick the perk",
+        "text": "2-for-1, 10% off, a free dessert — your call. You get a 4-digit PIN."
+      },
+      {
+        "title": "Stamp and welcome visitors",
+        "text": "When someone uses your perk, confirm it with your PIN on their phone. That's it."
+      }
+    ],
+    "formTitle": "List my restaurant",
+    "formIntro": "Leave your details and we'll be in touch within a few days.",
+    "businessName": "Restaurant name",
+    "category": "Cuisine",
+    "categoryPlaceholder": "Seafood, tacos, Italian…",
+    "city": "Area",
+    "choose": "Choose an area",
+    "contactName": "Your name",
+    "whatsapp": "WhatsApp",
+    "whatsappHint": "Include the country code, e.g. +52 998 123 4567.",
+    "email": "Email",
+    "optional": "optional",
+    "offer": "What perks would you offer?",
+    "offerPlaceholder": "e.g. free dessert with dinner, 2-for-1 margaritas",
+    "message": "Anything else we should know?",
+    "consent": "By sending this you agree we may contact you on WhatsApp or by email. More in our <link>privacy notice</link>.",
+    "submit": "Send request",
+    "sending": "Sending…",
+    "successTitle": "Got it — thank you!",
+    "successText": "We'll reach out in the next few days to get to know you.",
+    "errors": {
+      "required": "Please fill this in.",
+      "email": "Please check the email.",
+      "phone": "Please check the number and include the country code.",
+      "form": "Please check the highlighted fields.",
+      "rate": "We've received several requests in a row. Please try again a little later.",
+      "generic": "Something went wrong. Please try again in a few minutes."
+    },
+    "hotelsTitle": "Run a hotel?",
+    "hotelsText": "Gift the passport to your guests: physical QR cards with volume pricing.",
+    "hotelsCta": "Message us on WhatsApp",
+    "hotelsMessage": "Hi, I run a hotel and I'd like to know more about Puerto Morelos Vive!"
+  },
+  "legal": {
+    "updated": "Last updated: {date}",
+    "terms": [
+      {
+        "title": "What Puerto Morelos Vive! is",
+        "body": "Puerto Morelos Vive! is a discount passport giving access to perks at partner businesses in the Riviera Maya listed in the site's guide. By buying or activating it you accept these terms."
+      },
+      {
+        "title": "Using perks",
+        "body": "Each perk can be used once per passport and is marked as used with the business's PIN. Specific conditions (days, hours, scope) are those shown on each perk, and each perk has its own end date."
+      },
+      {
+        "title": "Passport validity",
+        "body": "The passport doesn't expire — it runs out once all its perks have been used. Businesses may join or leave; new perks are added automatically."
+      },
+      {
+        "title": "Business responsibility",
+        "body": "Each business is responsible for the products and services it offers and for honouring its published perk. If a business doesn't honour a valid perk, message us and we'll sort it out."
+      },
+      {
+        "title": "Payments and refunds",
+        "body": "Payments are processed by Mercado Pago. If you haven't used any perk, you can request a refund within 10 days of purchase."
+      },
+      {
+        "title": "Physical passports",
+        "body": "An unregistered physical card belongs to whoever holds it: it's linked to the first person who registers it. Treat it like cash."
+      },
+      {
+        "title": "Contact",
+        "body": "For any question, message us on WhatsApp using the contact details on this site."
+      }
+    ],
+    "privacy": [
+      {
+        "title": "Who we are",
+        "body": "Puerto Morelos Vive! is responsible for your personal data under Mexico's Federal Law on the Protection of Personal Data Held by Private Parties."
+      },
+      {
+        "title": "What we collect",
+        "body": "Your name, WhatsApp number and, if you share it, your email. Online payments are handled by Mercado Pago — we never store card details. For businesses that apply, we keep the details from the form."
+      },
+      {
+        "title": "How we use it",
+        "body": "To send and recover your passport, record which perks you've used, support you and, for businesses, get in touch about joining. We never sell or share your data with third parties for marketing."
+      },
+      {
+        "title": "How long we keep it",
+        "body": "While your passport has perks left and for up to 12 months afterwards, unless the law requires otherwise."
+      },
+      {
+        "title": "Your rights",
+        "body": "You can request access, correction, deletion or objection (ARCO rights) through this site's contact details. We reply within 20 business days."
+      },
+      {
+        "title": "Cookies",
+        "body": "We only use one cookie, to remember your language. No advertising cookies."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "This stop isn't on the map",
+    "text": "The page you're looking for doesn't exist, or the place is no longer taking part. Head back to the guide and pick another stamp.",
+    "places": "See all places",
+    "home": "Go home",
+    "stamp": "NOT FOUND"
+  },
+  "journey": {
+    "kicker": "The passport's journey",
+    "title": "From Cancún to Tulum, one stamp at a time",
+    "intro": "Follow the coast: at every stop there's a stamp and the restaurants we picked for you.",
+    "introSoon": "Follow the coast: today the passport starts in {zones}, and the other stops join soon. A stamp waits at each one.",
+    "introNone": "Follow the coast: a stamp and our pick of restaurants will wait at every stop. The first ones join soon.",
+    "places": "{count, plural, =0 {Restaurants on the way} one {# restaurant} other {# restaurants}}",
+    "stampIt": "Stamp {city}",
+    "stamped": "{city} stamped",
+    "progress": "{count} of {total} stamps",
+    "unlockTitle": "You're a local now!",
+    "unlockText": "You stamped every stop. Now do it for real — with discounts.",
+    "unlockCta": "Get my passport",
+    "close": "Close",
+    "hint": "Tap each stamp to stamp it"
+  },
+  "card": {
+    "coverHint": "Tap to open",
+    "passport": "Passport",
+    "number": "No.",
+    "holder": "Holder",
+    "zone": "Valid in",
+    "zoneValue": "Riviera Maya",
+    "expires": "Expires",
+    "expiresValue": "Never",
+    "saved": "You've saved USD {saved} of USD {total}",
+    "left": "{count, plural, =0 {You've used every perk} one {# perk left} other {# perks left}}",
+    "allCities": "All",
+    "filter": "Area",
+    "stampsTitle": "Your stamps",
+    "used": "Stamped",
+    "usedOn": "Stamped on {date}",
+    "available": "Available",
+    "validUntil": "Valid until {date}",
+    "noEnd": "No end date",
+    "value": "Approx. value USD {value}",
+    "directions": "Get directions",
+    "close": "Close",
+    "useIt": "Use this perk",
+    "handOver": "Hand your phone to the restaurant",
+    "handOverText": "Staff type their PIN to stamp this perk.",
+    "pinLabel": "Restaurant PIN",
+    "pinDigit": "Digit {n}",
+    "delete": "Delete",
+    "checking": "Checking…",
+    "holdToStamp": "Press and hold to stamp",
+    "holdHint": "Keep your finger down until the stamp lands.",
+    "stampNow": "Stamp now",
+    "stamping": "Stamping…",
+    "done": "Stamped!",
+    "doneText": "Enjoy.",
+    "live": "Live stamp",
+    "errors": {
+      "pin": "Wrong PIN. Try again.",
+      "locked": "Too many attempts. Please wait 15 minutes.",
+      "used": "This perk has already been used.",
+      "offer": "This perk is no longer available.",
+      "card": "This passport isn't active.",
+      "generic": "Couldn't stamp it. Check your connection and try again."
+    },
+    "saveWhatsapp": "Save to my WhatsApp",
+    "saveWhatsappText": "My Puerto Morelos Vive! passport: {url}",
+    "support": "Support code: {code}",
+    "lost": "Lost your link? Message us on WhatsApp.",
+    "voidTitle": "This passport has been cancelled",
+    "voidText": "If you think this is a mistake, message us on WhatsApp with code {code}.",
+    "activate": {
+      "kicker": "Physical passport",
+      "title": "Activate your passport",
+      "text": "This passport doesn't belong to anyone yet. Register it and it's yours — next time, just scan the same QR.",
+      "name": "Your name",
+      "whatsapp": "WhatsApp",
+      "whatsappHint": "Include the country code, e.g. +52 998 123 4567.",
+      "email": "Email",
+      "optional": "optional",
+      "submit": "Activate my passport",
+      "sending": "Activating…",
+      "consent": "By activating it you accept the <terms>terms</terms> and the <privacy>privacy notice</privacy>.",
+      "taken": "This passport has already been activated. Reload the page.",
+      "required": "Please fill this in.",
+      "phone": "Please check the number and include the country code.",
+      "emailInvalid": "Please check the email."
+    },
+    "install": "Add to home screen",
+    "installIos": "To keep it as an app: tap Share, then “Add to Home Screen”."
+  },
+  "buy": {
+    "kicker": "Get it",
+    "title": "Your passport, in a minute",
+    "intro": "Fill in your details, pay with Mercado Pago and get your passport instantly — ready to save to your WhatsApp.",
+    "name": "Your name",
+    "namePlaceholder": "As you'd like it on your passport",
+    "whatsapp": "WhatsApp",
+    "whatsappHint": "Include the country code, e.g. +1 555 123 4567. We'll send your passport there.",
+    "email": "Email",
+    "optional": "optional",
+    "accept": "I accept the <terms>terms</terms> and the <privacy>privacy notice</privacy>.",
+    "submit": "Pay with Mercado Pago",
+    "sending": "Taking you to Mercado Pago…",
+    "secure": "Secure payment with Mercado Pago: card, OXXO or bank transfer. We never store your card details.",
+    "summary": "Your order",
+    "item": "Puerto Morelos Vive! passport",
+    "holderPreview": "Holder",
+    "holderPlaceholder": "Your name here",
+    "perks": "{total, plural, =0 {Perks at hand-picked restaurants} other {Up to USD # in perks}}",
+    "places": "{count, plural, =0 {Hand-picked restaurants} one {# restaurant} other {# restaurants}} in {zones}",
+    "noExpiry": "Never expires — use it until the perks run out",
+    "total": "Total",
+    "closedTitle": "Online checkout opens very soon",
+    "closedText": "In the meantime, message us on WhatsApp and we'll sell you one in person.",
+    "closedCta": "Message us on WhatsApp",
+    "errors": {
+      "required": "Please fill this in.",
+      "phone": "Please check the number and include the country code.",
+      "email": "Please check the email.",
+      "accept": "Please accept the terms.",
+      "form": "Please check the highlighted fields.",
+      "generic": "We couldn't reach Mercado Pago. Please try again in a few minutes."
+    }
+  },
+  "purchase": {
+    "okTitle": "All set, {name}! The passport is yours",
+    "okText": "Save it to your WhatsApp so it's handy at every restaurant.",
+    "open": "Open my passport",
+    "save": "Save to my WhatsApp",
+    "saveText": "My Puerto Morelos Vive! passport: {url}",
+    "code": "Code: {code}",
+    "processingTitle": "Confirming your payment",
+    "processingText": "It usually takes a few seconds. This page refreshes on its own.",
+    "pendingTitle": "Your payment is pending",
+    "pendingText": "Cash or OXXO payments can take a few hours to clear. Once confirmed, come back to this page or message us on WhatsApp and we'll send your passport.",
+    "failedTitle": "The payment didn't go through",
+    "failedText": "You haven't been charged. You can try again with another payment method.",
+    "retry": "Try again",
+    "unknownTitle": "We couldn't find this order",
+    "unknownText": "If you've already paid, message us on WhatsApp and we'll sort it out.",
+    "contact": "Message us on WhatsApp"
+  }
+}

@@ -1,0 +1,36 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: puerto-morelos-vive
+    runtime: node
+    plan: starter # avoids cold starts (free plan sleeps ~30 s)
+    region: ohio
+    # db:seed is idempotent: towns, categories, settings and the first admin
+    buildCommand: npm ci && npm run db:migrate && npm run db:seed && npm run build
+    startCommand: npm run start
+    healthCheckPath: /es
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false # e.g. https://puerto-morelos-vive.onrender.com
+      - key: DATABASE_URL
+        sync: false # Supabase transaction pooler (port 6543)
+      - key: DIRECT_URL
+        sync: false # Supabase direct connection, used by migrations
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false # first panel user, created once by db:seed
+      - key: ADMIN_NAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false # only read the first time, when that admin does not exist yet
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: MP_ACCESS_TOKEN
+        sync: false
+      - key: MP_WEBHOOK_SECRET
+        sync: false

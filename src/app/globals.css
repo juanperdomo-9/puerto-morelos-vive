@@ -1,0 +1,355 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Design tokens — "Pasaporte de sellos"
+   ------------------------------------------------------------------ */
+@theme {
+  --color-ink: #14213d;
+  --color-ink-soft: #2b3550;
+  --color-sun: #f6c445;
+  --color-paper: #f5efe3;
+  --color-paper-deep: #ece4d4;
+  --color-card: #fffaf0;
+  --color-reef: #1e9aa0;
+  --color-reef-deep: #137177; /* reef dark enough for text on paper (AA) */
+  --color-coral: #e0573a;
+  --color-coral-deep: #b8401f; /* coral for small text on paper (AA) */
+  --color-muted: #6b6a64;
+
+  --font-display: var(--font-gloock), Georgia, serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+
+  --ease-stamp: cubic-bezier(0.3, 1.6, 0.5, 1);
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root {
+  --header-h: 76px;
+  --gutter: 16px;
+  /* Paper grain, generated once as an inline SVG */
+  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .08 0 0 0 0 .13 0 0 0 0 .24 0 0 0 .055 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (min-width: 768px) {
+  :root { --gutter: 40px; }
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-paper) var(--paper-grain);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--color-sun); color: var(--color-ink); }
+
+:focus-visible {
+  outline: 3px solid var(--color-reef);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Lenis recommended base styles */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* ------------------------------------------------------------------
+   Layout helpers
+   ------------------------------------------------------------------ */
+@utility wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* Perforated passport edge, used as a divider */
+@utility perforation {
+  height: 12px;
+  background: radial-gradient(circle 4px at 8px 6px, var(--color-ink) 92%, #0000) 0 0 / 16px 12px repeat-x;
+  opacity: 0.18;
+}
+
+/* Small caps label used for "passport data" */
+@utility eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* ------------------------------------------------------------------
+   Reveal system
+   Elements marked [data-reveal] start hidden only when JS is running
+   (html.js) and motion is allowed. A delayed CSS fallback guarantees
+   they become visible even if scripts fail. Phones never pre-hide: the
+   first screen paints at once and only content below it animates in
+   (MotionManager hides that part itself).
+   ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: no-preference) and (min-width: 768px) {
+  html.js [data-reveal]:not(.is-revealed),
+  html.js [data-split]:not(.is-revealed) {
+    opacity: 0;
+    animation: reveal-fallback 0s 3s forwards;
+  }
+}
+@keyframes reveal-fallback { to { opacity: 1; } }
+
+/* SplitText masks: each line clips the words that slide up into it */
+.split-mask { overflow: clip; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+
+/* ------------------------------------------------------------------
+   Page transition — "pasar la hoja"
+   The new page is uncovered by a diagonal sheet sweeping right→left;
+   the old page sinks slightly, like a page under a turning sheet.
+   ------------------------------------------------------------------ */
+::view-transition { pointer-events: none; }
+
+::view-transition-old(.page-turn) {
+  animation: page-sink 700ms var(--ease-out-soft) both;
+}
+::view-transition-new(.page-turn) {
+  animation: page-sweep 700ms cubic-bezier(0.65, 0, 0.25, 1) both;
+}
+@keyframes page-sink {
+  to { transform: translateX(-4%) scale(0.98); filter: brightness(0.82); }
+}
+@keyframes page-sweep {
+  from { clip-path: polygon(115% 0, 130% 0, 115% 100%, 100% 100%); }
+  to { clip-path: polygon(-30% 0, 130% 0, 115% 100%, -45% 100%); }
+}
+
+/* Header stays still while pages turn */
+::view-transition-group(site-header) { animation: none; z-index: 100; }
+::view-transition-old(site-header) { display: none; }
+::view-transition-new(site-header) { animation: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   "Itinerary" pointer: the native cursor stays; a luggage tag hangs from
+   it on a string over labelled elements (see Cursor.tsx)
+   ------------------------------------------------------------------ */
+.luggage-tag {
+  position: fixed;
+  left: 0;
+  top: 0;
+  display: grid;
+  justify-items: center;
+  transform-origin: 50% 0;
+  will-change: transform;
+}
+.luggage-string {
+  width: 1.5px;
+  height: 26px;
+  background: currentColor;
+  color: var(--color-ink);
+  transform-origin: top;
+  transition: scale 0.35s var(--ease-out-soft);
+  scale: 1 0;
+}
+.luggage-card {
+  position: relative;
+  padding: 7px 14px 7px 22px;
+  border-radius: 4px 4px 10px 10px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 8px 18px -8px rgb(20 33 61 / 0.5);
+  transition: scale 0.4s var(--ease-stamp), opacity 0.2s;
+  scale: 0;
+  opacity: 0;
+}
+/* Eyelet where the string ties on */
+.luggage-card::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  margin-top: -3.5px;
+  border-radius: 50%;
+  background: var(--color-paper);
+  box-shadow: inset 0 0 0 1.5px var(--color-sun);
+}
+.luggage-tag[data-tone="sun"] .luggage-card { background: var(--color-sun); color: var(--color-ink); }
+.luggage-tag[data-tone="sun"] .luggage-card::before { background: var(--color-ink); }
+.luggage-tag[data-tone="sun"] .luggage-string { color: var(--color-sun); }
+.luggage-tag[data-on="true"] .luggage-string { scale: 1; }
+.luggage-tag[data-on="true"] .luggage-card { scale: 1; opacity: 1; transition-delay: 0.08s; }
+
+/* Preloader visibility is decided before paint (see layout inline script) */
+html:not(.js) #preloader,
+html.no-preload #preloader { display: none; }
+#preloader { animation: preloader-failsafe 0s 4s forwards; }
+@keyframes preloader-failsafe { to { visibility: hidden; opacity: 0; } }
+
+/* ------------------------------------------------------------------
+   Ticket button: a boarding-pass stub with punched notches
+   ------------------------------------------------------------------ */
+@utility ticket {
+  --notch: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 14px 28px;
+  font-weight: 600;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  -webkit-mask:
+    radial-gradient(circle var(--notch) at 0 50%, #0000 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--notch) at 100% 50%, #0000 98%, #000) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle var(--notch) at 0 50%, #0000 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle var(--notch) at 100% 50%, #0000 98%, #000) right / 51% 100% no-repeat;
+  transition: rotate 0.35s var(--ease-out-soft), background-color 0.3s;
+  &:hover { rotate: -1.5deg; background-color: var(--color-coral-deep); }
+}
+.ticket-stub {
+  border-left: 1.5px dashed color-mix(in srgb, currentColor 45%, transparent);
+  padding-left: 12px;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* Highlight under the hero's last line, painted after the words land */
+.hl {
+  background: linear-gradient(var(--color-sun), var(--color-sun)) 0 88% / 0% 0.26em no-repeat;
+  transition: background-size 0.9s 0.9s var(--ease-out-soft);
+}
+.is-revealed .hl, html:not(.js) .hl { background-size: 100% 0.26em; }
+@media (prefers-reduced-motion: reduce) { .hl { background-size: 100% 0.26em; } }
+
+/* Passport poster: CSS-only entrance (no opacity) so it still counts as painted */
+.passport-enter { animation: passport-in 1.2s 0.15s var(--ease-out-soft) both; }
+@keyframes passport-in { from { translate: 0 60px; rotate: 8deg; } }
+
+/* Gentle idle float for the passport poster */
+@keyframes float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -10px; }
+}
+
+/* Preloader cover enters with CSS (not JS) so it paints on the very first
+   frame — it is the page's first contentful element on a cold visit */
+.preloader-cover { animation: pre-cover-in 0.6s var(--ease-out-soft) both; }
+@keyframes pre-cover-in { from { translate: 0 40px; rotate: -6deg; } }
+/* The stamp hit is also CSS-timed, so it lands on schedule even on slow phones */
+.preloader-stamp { animation: pre-stamp-hit 0.35s 0.72s var(--ease-stamp) both; }
+@keyframes pre-stamp-hit { from { scale: 2.6; transform: rotate(-40deg); opacity: 0; } }
+
+/* Under the intro the hero title is already painted (it is the LCP);
+   the lifting sheet is its reveal, so it skips the word animation */
+html.js:not(.no-preload) [data-split-lcp] { opacity: 1; animation: none; }
+
+/* Phones skip the SVG ink/grain filters (turbulence is costly to raster
+   on slow CPUs and the texture is barely visible at that size) */
+@media (max-width: 767px) {
+  svg [filter] { filter: none; }
+}
+
+/* ------------------------------------------------------------------
+   Postage-stamp frame: scalloped perforations cut out of the padding
+   ------------------------------------------------------------------ */
+@utility stamp-edge {
+  padding: 7px;
+  -webkit-mask:
+    conic-gradient(#000 0 0) content-box,
+    radial-gradient(farthest-side, #0000 96%, #000) 0 0 / 14px 14px round;
+  mask:
+    conic-gradient(#000 0 0) content-box,
+    radial-gradient(farthest-side, #0000 96%, #000) 0 0 / 14px 14px round;
+}
+
+/* FAQ accordion: the answer unfolds like a page (grid-rows trick, no JS) */
+.faq-item > summary { list-style: none; }
+.faq-item > summary::-webkit-details-marker { display: none; }
+.faq-item::details-content {
+  block-size: 0;
+  overflow: clip;
+  transition: block-size 0.45s var(--ease-out-soft), content-visibility 0.45s allow-discrete;
+}
+.faq-item[open]::details-content { block-size: auto; }
+@supports (interpolate-size: allow-keywords) { :root { interpolate-size: allow-keywords; } }
+.faq-icon { transition: rotate 0.35s var(--ease-stamp); }
+.faq-item[open] .faq-icon { rotate: 45deg; }
+
+/* "List my business" success: the panel unfolds and a stamp lands on it */
+.join-sent { animation: join-unfold 0.6s var(--ease-out-soft) both; transform-origin: top; }
+.join-stamp { animation: pre-stamp-hit 0.4s 0.35s var(--ease-stamp) both; }
+@keyframes join-unfold { from { transform: perspective(900px) rotateX(-70deg); opacity: 0; } }
+
+/* "Stamp the site": ink left by a click, and the unlock note */
+.journey-mark { animation: pre-stamp-hit 0.4s var(--ease-stamp) both; opacity: 0.85; }
+.journey-unlock { animation: join-unfold 0.6s var(--ease-out-soft) both; }
+
+/* ------------------------------------------------------------------
+   Digital passport (/tarjeta)
+   ------------------------------------------------------------------ */
+.cover-hinge { transition: transform 0.65s cubic-bezier(0.6, 0, 0.3, 1); transform-style: preserve-3d; }
+.cover-hinge.is-opening { transform: rotateY(-112deg); }
+
+/* Iridescent security foil; --tilt-x/y come from pointer or device tilt */
+.holo-band {
+  --tilt-x: 0.5;
+  --tilt-y: 0.5;
+  background:
+    linear-gradient(115deg, #f6c445, #ffd1e8 18%, #9be7e2 36%, #f5efe3 50%, #b9c6ff 66%, #f6c445 84%, #ffd1e8);
+  background-size: 300% 100%;
+  background-position: calc(var(--tilt-x) * 100%) calc(var(--tilt-y) * 100%);
+  transition: background-position 0.3s ease-out;
+  box-shadow: inset 0 0 0 1px rgb(20 33 61 / 0.12);
+}
+.passport-app { --tilt-x: 0.5; --tilt-y: 0.5; }
+.ink-fill { transition: width 1.2s var(--ease-out-soft); }
+
+/* Visa dialog slides up like a page */
+.visa-sheet[open] { animation: sheet-up 0.45s var(--ease-out-soft); }
+@keyframes sheet-up { from { transform: translateY(40px); opacity: 0; } }
+
+/* Wrong PIN */
+.pin-shake { animation: pin-shake 0.4s; }
+@keyframes pin-shake { 25% { transform: translateX(-8px); } 50% { transform: translateX(7px); } 75% { transform: translateX(-4px); } }
+
+/* Press-and-hold: an ink ring fills while the finger stays down */
+.hold-ring { background: conic-gradient(var(--color-sun) calc(var(--p, 0) * 1turn), transparent 0); mask: radial-gradient(farthest-side, #0000 calc(100% - 8px), #000 calc(100% - 7px)); }
+.hold-button.is-holding .hold-ring { animation: hold-fill 0.9s linear forwards; }
+.hold-button.is-holding svg { transform: translateY(10px) scale(0.96); transition: transform 0.9s ease-in; }
+@property --p { syntax: "<number>"; inherits: false; initial-value: 0; }
+@keyframes hold-fill { to { --p: 1; } }
+
+/* Fresh stamp lands */
+.live-stamp { animation: pre-stamp-hit 0.45s var(--ease-stamp) both; }
+/* "Tap to open" bobs instead of fading, so it keeps full contrast */
+.cover-hint { animation: float 2.4s ease-in-out infinite; }
+
+/* Purchase approved: the "paid" stamp lands on the passport */
+.purchase-stamp { animation: pre-stamp-hit 0.45s 0.3s var(--ease-stamp) both; }

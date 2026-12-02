@@ -1,0 +1,473 @@
+{
+  "meta": {
+    "siteName": "Puerto Morelos Vive!",
+    "defaultTitle": "Puerto Morelos Vive! · Tu pasaporte de descuentos en la Riviera Maya",
+    "description": "Una tarjeta de ${price} MXN con beneficios en {places, plural, one {un restaurante elegido} other {restaurantes elegidos}} de {zones}.",
+    "zonesFallback": "la Riviera Maya",
+    "placesTitle": "Restaurantes adheridos",
+    "placesDescription": "Los restaurantes que recomendamos en la Riviera Maya, uno por tipo de cocina en cada zona, con beneficios exclusivos para ti.",
+    "joinTitle": "Suma tu restaurante",
+    "joinDescription": "Súmate gratis a Puerto Morelos Vive! y recibe turistas de hoteles y servicios de turismo. Un solo restaurante por tipo de cocina y zona.",
+    "buyTitle": "Compra tu pasaporte",
+    "buyDescription": "Compra tu pasaporte de descuentos en un minuto y recíbelo por WhatsApp.",
+    "termsTitle": "Términos y condiciones",
+    "termsDescription": "Condiciones de uso del pasaporte de descuentos Puerto Morelos Vive!",
+    "privacyTitle": "Aviso de privacidad",
+    "privacyDescription": "Cómo tratamos tus datos personales en Puerto Morelos Vive!",
+    "placeDescription": "{name} en {city}: {perk} con el pasaporte Puerto Morelos Vive!",
+    "placeDescriptionNoPerk": "{name} en {city}, uno de los comercios elegidos de Puerto Morelos Vive!",
+    "cardTitle": "Tu pasaporte",
+    "purchaseTitle": "Tu compra"
+  },
+  "a11y": {
+    "skip": "Saltar al contenido",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "home": "Puerto Morelos Vive!, inicio",
+    "langSwitch": "{current} {other}, cambiar idioma a {lang}",
+    "mainNav": "Navegación principal",
+    "mobileNav": "Navegación móvil"
+  },
+  "nav": {
+    "places": "Restaurantes",
+    "how": "Cómo funciona",
+    "join": "Suma tu restaurante",
+    "buy": "Comprar"
+  },
+  "lang": {
+    "es": "Español",
+    "en": "English"
+  },
+  "cursor": {
+    "view": "Ver",
+    "drag": "Arrastra",
+    "stamp": "¡A sellar!",
+    "free": "Es gratis",
+    "stampHere": "Sellar"
+  },
+  "preloader": {
+    "label": "Cargando tu pasaporte",
+    "serial": "Pasaporte Nº",
+    "stamp": "Puerto Morelos Vive!"
+  },
+  "hero": {
+    "kicker": "Pasaporte de descuentos · Riviera Maya",
+    "titleA": "Vive la Riviera",
+    "titleB": "como local.",
+    "titleHighlight": "Paga menos.",
+    "lead": "Una tarjeta, ${price} MXN. Adentro, {total, plural, =0 {beneficios} other {hasta USD # en beneficios}} en {places, plural, one {un restaurante elegido} other {restaurantes elegidos}} de {zones}. Cada vez que usas uno, te lo sellan.",
+    "cta": "Quiero mi pasaporte",
+    "price": "${price} MXN",
+    "secondary": "Ver restaurantes",
+    "data": {
+      "number": "Nº de pasaporte",
+      "zone": "Zona",
+      "zoneValue": "Riviera Maya",
+      "valid": "Válido en",
+      "validCount": "{count, plural, one {# ciudad} other {# ciudades}}",
+      "expires": "Vence",
+      "expiresValue": "Nunca"
+    },
+    "passportAlt": "Pasaporte azul marino de Puerto Morelos Vive! con sellos de tinta de la Riviera Maya",
+    "priceUsd": "≈ USD {usd}"
+  },
+  "how": {
+    "title": "Así funciona",
+    "steps": {
+      "one": {
+        "title": "Compras tu pasaporte",
+        "text": "Online en un minuto o en la recepción de tu hotel. Te llega el link por WhatsApp."
+      },
+      "two": {
+        "title": "Lo muestras",
+        "text": "En cada restaurante adherido abres tu pasaporte y eliges el beneficio."
+      },
+      "three": {
+        "title": "Te lo sellan",
+        "text": "El comercio lo marca con su PIN. Tu pasaporte se va llenando de sellos y de ahorro."
+      }
+    },
+    "scene": {
+      "airmail": "Correo aéreo · Por WhatsApp",
+      "to": "Para: Ana",
+      "address": "Riviera Maya, Q. Roo",
+      "delivered": "Tu pasaporte llegó",
+      "time": "21:14",
+      "passportNo": "Nº PMV-7K3QX9",
+      "hello": "Hola, Ana",
+      "perks": "{count} beneficios disponibles",
+      "perk1": "Postre gratis con la cena",
+      "perk2": "2x1 en margaritas",
+      "perk3": "Agua fresca de cortesía",
+      "receiptPlace": "Cocina del Muelle",
+      "receiptTable": "Mesa 4 · 2 personas",
+      "receiptItem1": "Pescado del día",
+      "receiptItem2": "Ceviche de la casa",
+      "receiptItem3": "Pay de limón",
+      "receiptPerk": "Beneficio: postre",
+      "receiptTotal": "Total",
+      "stamped": "Sellado · hoy 21:47"
+    }
+  },
+  "joinBand": {
+    "title": "¿Tienes un restaurante?",
+    "titleAccent": "Sumarte no cuesta nada.",
+    "points": {
+      "exclusive": "Un solo restaurante por tipo de cocina y zona: sin competencia directa.",
+      "reach": "Te llevamos turistas desde hoteles y servicios de turismo.",
+      "choose": "Tú eliges los beneficios: 2x1, 10 %, un postre… puedes ofrecer más de uno."
+    },
+    "cta": "Quiero sumar mi restaurante"
+  },
+  "soon": {
+    "kicker": "Página en preparación",
+    "title": "Esta página se está sellando",
+    "text": "Muy pronto vas a encontrar aquí todo el contenido. Mientras tanto, vuelve al inicio.",
+    "back": "Volver al inicio"
+  },
+  "footer": {
+    "tagline": "Comercios elegidos de la Riviera Maya, con un beneficio para ti.",
+    "contact": "Contacto",
+    "whatsapp": "Escríbenos por WhatsApp",
+    "rights": "© Puerto Morelos Vive!",
+    "madeIn": "Hecho con tinta en Quintana Roo",
+    "wordmark": "Morelos Vive!",
+    "legalNav": "Legales",
+    "terms": "Términos",
+    "privacy": "Privacidad"
+  },
+  "guide": {
+    "kicker": "Guía de restaurantes",
+    "title": "Dónde comer como local",
+    "intro": "Elegimos un solo restaurante por tipo de cocina en cada zona: los que le recomendaríamos a un amigo. Cada uno tiene beneficios para ti en tu pasaporte.",
+    "filterCity": "Zona",
+    "filterCategory": "Cocina",
+    "all": "Todos",
+    "allCities": "Todas",
+    "count": "{count, plural, =0 {Ningún restaurante} one {# restaurante} other {# restaurantes}}",
+    "empty": "Todavía no hay restaurantes aquí. Muy pronto vas a encontrar lugares nuevos.",
+    "soonStamp": "Próximamente",
+    "perk": "Tu beneficio",
+    "morePerks": "+{count} más",
+    "noPerk": "Beneficio en preparación",
+    "value": "≈ USD {value}",
+    "ctaTitle": "Todos estos beneficios caben en un pasaporte.",
+    "cta": "Quiero mi pasaporte",
+    "listTitle": "Restaurantes adheridos"
+  },
+  "place": {
+    "back": "Todos los restaurantes",
+    "whyGo": "Por qué ir",
+    "perksTitle": "Con tu pasaporte",
+    "visa": "Visa",
+    "value": "Valor aprox.",
+    "validUntil": "Válido hasta el {date}",
+    "noEnd": "Sin fecha de vencimiento",
+    "howToUse": "Muestra tu pasaporte antes de pedir la cuenta: el comercio lo marca con su PIN y queda sellado.",
+    "noOffer": "Este restaurante está preparando sus beneficios. Vuelve pronto.",
+    "visit": "Para visitarlo",
+    "address": "Dirección",
+    "directions": "Cómo llegar",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "photoAlt": "{name}, foto {n}",
+    "cta": "Quiero mi pasaporte",
+    "more": "Más lugares en {city}",
+    "moreAll": "Más restaurantes elegidos"
+  },
+  "featured": {
+    "kicker": "Algunos de los elegidos",
+    "title": "Lugares que le recomendaríamos a un amigo",
+    "all": "Ver todos los restaurantes"
+  },
+  "number": {
+    "kicker": "Lo que llevas en el bolsillo",
+    "text": "en beneficios repartidos en {count, plural, one {# restaurante} other {# restaurantes}}, por ${price} MXN.",
+    "soon": "Los primeros restaurantes se están sumando. El pasaporte crece con cada uno: los beneficios nuevos aparecen solos en el tuyo."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Cómo recibo mi pasaporte?",
+        "a": "Al comprarlo online te llega un link a tu WhatsApp. Ese link es tu pasaporte: ábrelo en cualquier restaurante adherido. Si te lo dio tu hotel, escanea el QR de la tarjeta y regístrate con tu nombre y WhatsApp."
+      },
+      {
+        "q": "¿Cuántos beneficios puedo usar?",
+        "a": "Todos. Con un solo pasaporte usas cada beneficio de cada restaurante una vez, hasta que se te acaben. Algunos restaurantes tienen más de uno."
+      },
+      {
+        "q": "¿Vence?",
+        "a": "No. El pasaporte se termina cuando usas todos los beneficios. Cada beneficio sí tiene su propia fecha de validez, que ves en tu pasaporte."
+      },
+      {
+        "q": "¿Sirve para varias personas?",
+        "a": "Sí. Los beneficios son para la mesa, según lo que diga cada uno. Si dice «un postre», es un postre; si dice «10 % en la cena», es para toda la cuenta."
+      },
+      {
+        "q": "¿Qué pasa si pierdo el link?",
+        "a": "Escríbenos por WhatsApp con tu nombre y te lo reenviamos. Tus sellos quedan guardados."
+      },
+      {
+        "q": "¿Aparecen restaurantes nuevos?",
+        "a": "Sí. Cuando un restaurante nuevo se suma, sus beneficios aparecen solos en tu pasaporte, aunque lo hayas comprado antes."
+      }
+    ]
+  },
+  "join": {
+    "kicker": "Para restaurantes",
+    "title": "Más turistas en tu puerta, sin pagar nada",
+    "intro": "Puerto Morelos Vive! es un pasaporte de descuentos que llega a los turistas a través de hoteles, servicios de turismo y comunidad local. Tú ofreces uno o más beneficios; nosotros te llevamos gente.",
+    "stepsTitle": "Cómo es sumarse",
+    "steps": [
+      {
+        "title": "Te sumamos",
+        "text": "Nos cuentas qué ofreces y armamos tu ficha en la guía, en español e inglés."
+      },
+      {
+        "title": "Eliges el beneficio",
+        "text": "Un 2x1, un 10 %, un postre: lo decides tú. Te damos un PIN de 4 dígitos."
+      },
+      {
+        "title": "Sellas y recibes turistas",
+        "text": "Cuando alguien usa tu beneficio, lo marcas con tu PIN en su celular. Listo."
+      }
+    ],
+    "formTitle": "Quiero sumar mi restaurante",
+    "formIntro": "Déjanos tus datos y te escribimos en los próximos días.",
+    "businessName": "Nombre del restaurante",
+    "category": "Tipo de cocina",
+    "categoryPlaceholder": "Mariscos, tacos, italiana…",
+    "city": "Zona",
+    "choose": "Elige una zona",
+    "contactName": "Tu nombre",
+    "whatsapp": "WhatsApp",
+    "whatsappHint": "Con código de país, por ejemplo +52 998 123 4567.",
+    "email": "Email",
+    "optional": "opcional",
+    "offer": "¿Qué beneficios ofrecerías?",
+    "offerPlaceholder": "Ej.: postre gratis con la cena, 2x1 en margaritas",
+    "message": "¿Algo más que quieras contarnos?",
+    "consent": "Al enviar aceptas que te contactemos por WhatsApp o email. Más info en el <link>aviso de privacidad</link>.",
+    "submit": "Enviar solicitud",
+    "sending": "Enviando…",
+    "successTitle": "¡Recibimos tu solicitud!",
+    "successText": "Te escribimos en los próximos días para conocerte.",
+    "errors": {
+      "required": "Completa este campo.",
+      "email": "Revisa el email.",
+      "phone": "Revisa el número: incluye el código de país.",
+      "form": "Revisa los campos marcados.",
+      "rate": "Recibimos varias solicitudes seguidas. Intenta de nuevo en un rato.",
+      "generic": "Algo salió mal. Intenta de nuevo en unos minutos."
+    },
+    "hotelsTitle": "¿Tienes un hotel?",
+    "hotelsText": "Regala el pasaporte a tus huéspedes: tarjetas físicas con QR y precio especial por volumen.",
+    "hotelsCta": "Escríbenos por WhatsApp",
+    "hotelsMessage": "Hola, tengo un hotel y quiero saber más sobre Puerto Morelos Vive!"
+  },
+  "legal": {
+    "updated": "Última actualización: {date}",
+    "terms": [
+      {
+        "title": "Qué es Puerto Morelos Vive!",
+        "body": "Puerto Morelos Vive! es un pasaporte de descuentos que da acceso a beneficios en comercios adheridos de la Riviera Maya que figuran en la guía del sitio. Al comprarlo o activarlo aceptas estas condiciones."
+      },
+      {
+        "title": "Uso de los beneficios",
+        "body": "Cada beneficio se usa una sola vez por pasaporte y se marca como usado con el PIN del comercio. Las condiciones particulares (días, horarios, alcance) son las que figuran en cada beneficio. Cada beneficio tiene su propia fecha de validez."
+      },
+      {
+        "title": "Vigencia del pasaporte",
+        "body": "El pasaporte no vence: se agota cuando se usan todos sus beneficios. Los comercios pueden sumarse o dejar de participar; los beneficios nuevos se agregan automáticamente."
+      },
+      {
+        "title": "Responsabilidad de los comercios",
+        "body": "Cada comercio es responsable de los productos y servicios que ofrece y de respetar el beneficio publicado. Si un comercio no respeta un beneficio vigente, escríbenos y lo resolvemos."
+      },
+      {
+        "title": "Pagos y reembolsos",
+        "body": "Los pagos se procesan con Mercado Pago. Si no usaste ningún beneficio, puedes pedir el reembolso dentro de los 10 días posteriores a la compra."
+      },
+      {
+        "title": "Pasaportes físicos",
+        "body": "Una tarjeta física sin registrar es al portador: queda asociada a la primera persona que la registra. Cuídala como cuidarías efectivo."
+      },
+      {
+        "title": "Contacto",
+        "body": "Para cualquier consulta, escríbenos por WhatsApp a través de los datos de contacto de este sitio."
+      }
+    ],
+    "privacy": [
+      {
+        "title": "Responsable",
+        "body": "Puerto Morelos Vive! es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares."
+      },
+      {
+        "title": "Qué datos pedimos",
+        "body": "Nombre, número de WhatsApp y, si lo das, email. Si compras online, Mercado Pago procesa el pago: no guardamos datos de tu tarjeta. De los comercios que se postulan guardamos los datos del formulario."
+      },
+      {
+        "title": "Para qué los usamos",
+        "body": "Para enviarte y recuperar tu pasaporte, registrar qué beneficios usaste, darte soporte y, en el caso de comercios, contactarte para sumarte. No vendemos ni compartimos tus datos con terceros con fines comerciales."
+      },
+      {
+        "title": "Cuánto tiempo los guardamos",
+        "body": "Mientras tu pasaporte tenga beneficios disponibles y hasta 12 meses después, salvo que la ley pida otro plazo."
+      },
+      {
+        "title": "Tus derechos",
+        "body": "Puedes pedir acceso, rectificación, cancelación u oposición (derechos ARCO) escribiéndonos por los medios de contacto de este sitio. Respondemos en un máximo de 20 días hábiles."
+      },
+      {
+        "title": "Cookies",
+        "body": "Usamos solo una cookie para recordar tu idioma. No usamos cookies de publicidad."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Este destino no está en el mapa",
+    "text": "La página que buscas no existe o el comercio ya no participa. Vuelve a la guía y elige otro sello.",
+    "places": "Ver comercios",
+    "home": "Ir al inicio",
+    "stamp": "NO ENCONTRADO"
+  },
+  "journey": {
+    "kicker": "El viaje del pasaporte",
+    "title": "De Cancún a Tulum, un sello a la vez",
+    "intro": "Sigue la costa: en cada parada te espera un sello y los restaurantes que elegimos para ti.",
+    "introSoon": "Sigue la costa: hoy el pasaporte arranca en {zones} y las demás paradas se suman muy pronto. En cada una te espera un sello.",
+    "introNone": "Sigue la costa: en cada parada te va a esperar un sello y los restaurantes que elegimos para ti. Los primeros se suman muy pronto.",
+    "places": "{count, plural, =0 {Restaurantes en camino} one {# restaurante} other {# restaurantes}}",
+    "stampIt": "Sellar {city}",
+    "stamped": "{city} sellado",
+    "progress": "{count} de {total} sellos",
+    "unlockTitle": "¡Ya eres local!",
+    "unlockText": "Sellaste todas las paradas. Ahora hazlo de verdad, con descuentos.",
+    "unlockCta": "Quiero mi pasaporte",
+    "close": "Cerrar",
+    "hint": "Toca cada sello para sellarlo"
+  },
+  "card": {
+    "coverHint": "Toca para abrir",
+    "passport": "Pasaporte",
+    "number": "Nº",
+    "holder": "Titular",
+    "zone": "Válido en",
+    "zoneValue": "Riviera Maya",
+    "expires": "Vence",
+    "expiresValue": "Nunca",
+    "saved": "Ahorraste USD {saved} de USD {total}",
+    "left": "{count, plural, =0 {Usaste todos tus beneficios} one {Te queda # beneficio} other {Te quedan # beneficios}}",
+    "allCities": "Todas",
+    "filter": "Zona",
+    "stampsTitle": "Tus sellos",
+    "used": "Sellado",
+    "usedOn": "Sellado el {date}",
+    "available": "Disponible",
+    "validUntil": "Válido hasta el {date}",
+    "noEnd": "Sin vencimiento",
+    "value": "Valor aprox. USD {value}",
+    "directions": "Cómo llegar",
+    "close": "Cerrar",
+    "useIt": "Cupón utilizado",
+    "handOver": "Entrégale el celular al restaurante",
+    "handOverText": "El restaurante escribe su PIN para sellar este beneficio.",
+    "pinLabel": "PIN del restaurante",
+    "pinDigit": "Dígito {n}",
+    "delete": "Borrar",
+    "checking": "Verificando…",
+    "holdToStamp": "Mantén apretado para sellar",
+    "holdHint": "Deja el dedo hasta que caiga el sello.",
+    "stampNow": "Sellar ahora",
+    "stamping": "Sellando…",
+    "done": "¡Sellado!",
+    "doneText": "Que lo disfrutes.",
+    "live": "Sello en vivo",
+    "errors": {
+      "pin": "PIN incorrecto. Prueba de nuevo.",
+      "locked": "Demasiados intentos. Espera 15 minutos.",
+      "used": "Este beneficio ya fue usado.",
+      "offer": "Este beneficio ya no está disponible.",
+      "card": "Este pasaporte no está activo.",
+      "generic": "No se pudo sellar. Revisa tu conexión e inténtalo de nuevo."
+    },
+    "saveWhatsapp": "Guardar en mi WhatsApp",
+    "saveWhatsappText": "Mi pasaporte Puerto Morelos Vive!: {url}",
+    "support": "Código para soporte: {code}",
+    "lost": "¿Perdiste el link? Escríbenos por WhatsApp.",
+    "voidTitle": "Este pasaporte fue anulado",
+    "voidText": "Si crees que es un error, escríbenos por WhatsApp con el código {code}.",
+    "activate": {
+      "kicker": "Pasaporte físico",
+      "title": "Activa tu pasaporte",
+      "text": "Este pasaporte todavía no tiene dueño. Regístralo y queda a tu nombre: después lo abres con este mismo QR.",
+      "name": "Tu nombre",
+      "whatsapp": "WhatsApp",
+      "whatsappHint": "Con código de país, por ejemplo +52 998 123 4567.",
+      "email": "Email",
+      "optional": "opcional",
+      "submit": "Activar mi pasaporte",
+      "sending": "Activando…",
+      "consent": "Al activarlo aceptas los <terms>términos</terms> y el <privacy>aviso de privacidad</privacy>.",
+      "taken": "Este pasaporte ya fue activado. Recarga la página.",
+      "required": "Completa este campo.",
+      "phone": "Revisa el número: incluye el código de país.",
+      "emailInvalid": "Revisa el email."
+    },
+    "install": "Agregar a la pantalla de inicio",
+    "installIos": "Para tenerlo como app: toca Compartir y luego «Agregar a inicio»."
+  },
+  "buy": {
+    "kicker": "Comprar",
+    "title": "Tu pasaporte, en un minuto",
+    "intro": "Completa tus datos, pagas con Mercado Pago y recibes tu pasaporte al instante. Te lo dejamos listo para guardarlo en tu WhatsApp.",
+    "name": "Tu nombre",
+    "namePlaceholder": "Como quieres que aparezca en tu pasaporte",
+    "whatsapp": "WhatsApp",
+    "whatsappHint": "Con código de país, por ejemplo +52 998 123 4567. Ahí te mandamos tu pasaporte.",
+    "email": "Email",
+    "optional": "opcional",
+    "accept": "Acepto los <terms>términos</terms> y el <privacy>aviso de privacidad</privacy>.",
+    "submit": "Pagar con Mercado Pago",
+    "sending": "Te llevamos a Mercado Pago…",
+    "secure": "Pago seguro con Mercado Pago: tarjeta, OXXO o transferencia. No guardamos los datos de tu tarjeta.",
+    "summary": "Tu compra",
+    "item": "Pasaporte Puerto Morelos Vive!",
+    "holderPreview": "Titular",
+    "holderPlaceholder": "Tu nombre aquí",
+    "perks": "{total, plural, =0 {Beneficios en restaurantes elegidos} other {Hasta USD # en beneficios}}",
+    "places": "{count, plural, =0 {Restaurantes elegidos} one {# restaurante} other {# restaurantes}} en {zones}",
+    "noExpiry": "No vence: lo usas hasta que se acaben los beneficios",
+    "total": "Total",
+    "closedTitle": "La compra online se habilita muy pronto",
+    "closedText": "Mientras tanto, escríbenos por WhatsApp y te lo vendemos en mano.",
+    "closedCta": "Escribir por WhatsApp",
+    "errors": {
+      "required": "Completa este campo.",
+      "phone": "Revisa el número: incluye el código de país.",
+      "email": "Revisa el email.",
+      "accept": "Necesitamos que aceptes los términos.",
+      "form": "Revisa los campos marcados.",
+      "generic": "No pudimos conectar con Mercado Pago. Intenta de nuevo en unos minutos."
+    }
+  },
+  "purchase": {
+    "okTitle": "¡Listo, {name}! Tu pasaporte ya es tuyo",
+    "okText": "Guárdalo en tu WhatsApp para tenerlo a mano en cada restaurante.",
+    "open": "Abrir mi pasaporte",
+    "save": "Guardar en mi WhatsApp",
+    "saveText": "Mi pasaporte Puerto Morelos Vive!: {url}",
+    "code": "Código: {code}",
+    "processingTitle": "Estamos confirmando tu pago",
+    "processingText": "Suele tardar unos segundos. Esta página se actualiza sola.",
+    "pendingTitle": "Tu pago está pendiente",
+    "pendingText": "Si pagaste en efectivo u OXXO, puede tardar unas horas en acreditarse. Cuando se confirme, vuelve a esta página o escríbenos por WhatsApp y te mandamos tu pasaporte.",
+    "failedTitle": "El pago no se completó",
+    "failedText": "No se hizo ningún cobro. Puedes intentarlo de nuevo con otro medio de pago.",
+    "retry": "Intentar de nuevo",
+    "unknownTitle": "No encontramos esta compra",
+    "unknownText": "Si ya pagaste, escríbenos por WhatsApp y lo resolvemos.",
+    "contact": "Escribir por WhatsApp"
+  }
+}
