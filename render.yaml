@@ -4,7 +4,7 @@ services:
     name: puerto-morelos-vive
     runtime: node
     plan: starter # avoids cold starts (free plan sleeps ~30 s)
-    region: ohio
+    region: oregon # same region as the Supabase project (us-west-2)
     # db:seed is idempotent: towns, categories, settings and the first admin
     buildCommand: npm ci && npm run db:migrate && npm run db:seed && npm run build
     startCommand: npm run start
