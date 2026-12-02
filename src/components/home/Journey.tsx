@@ -14,7 +14,7 @@ export type JourneyStop = {
   slug: string;
   name: string;
   emblem: EmblemName;
-  restaurants: { slug: string; name: string; perks: number }[];
+  places: { slug: string; name: string; perks: number }[];
 };
 
 const INKS = ["text-reef", "text-coral", "text-ink", "text-[#b8861b]", "text-reef-deep"];
@@ -134,7 +134,7 @@ export function Journey({ stops, zones }: { stops: JourneyStop[]; zones: string 
           .fromTo(route, { strokeDasharray: () => len, strokeDashoffset: () => len }, { strokeDashoffset: 0, duration: 1 }, 0)
           .to("[data-traveler]", { motionPath: { path: route, align: route, alignOrigin: [0.5, 0.5], autoRotate: true }, duration: 1 }, 0);
 
-        // Each stop's restaurants fan out as the route reaches it
+        // Each stop's places fan out as the route reaches it
         gsap.utils.toArray<HTMLElement>("[data-stop]").forEach((stop) => {
           gsap.from(stop.querySelectorAll("[data-fan]"), {
             y: 60,
@@ -186,7 +186,7 @@ export function Journey({ stops, zones }: { stops: JourneyStop[]; zones: string 
           <p className="eyebrow text-coral-deep">{t("kicker")}</p>
           <h2 id="journey-title" className="mt-4 font-display text-[clamp(40px,5vw,76px)] leading-[0.95]">{t("title")}</h2>
           <p className="mt-6 max-w-md text-lg text-ink-soft">
-            {stops.every((s) => s.restaurants.length > 0) ? t("intro") : zones ? t("introSoon", { zones }) : t("introNone")}
+            {stops.every((s) => s.places.length > 0) ? t("intro") : zones ? t("introSoon", { zones }) : t("introNone")}
           </p>
           <p className="mt-6 text-sm text-muted">
             {t("hint")} · <span aria-live="polite">{t("progress", { count: stamped.length, total: stops.length })}</span>
@@ -224,13 +224,13 @@ export function Journey({ stops, zones }: { stops: JourneyStop[]; zones: string 
                   <div>
                     <p className="eyebrow text-muted">{String(i + 1).padStart(2, "0")}</p>
                     <h3 className="font-display text-[clamp(32px,3.4vw,52px)] leading-none">{stop.name}</h3>
-                    <p className="mt-1 text-sm text-muted">{t("places", { count: stop.restaurants.length })}</p>
+                    <p className="mt-1 text-sm text-muted">{t("places", { count: stop.places.length })}</p>
                   </div>
                 </div>
 
-                {stop.restaurants.length > 0 && (
+                {stop.places.length > 0 && (
                   <ul className="flex flex-wrap gap-3 motion-safe:lg:max-w-[520px]">
-                    {stop.restaurants.slice(0, 5).map((r, j) => (
+                    {stop.places.slice(0, 5).map((r, j) => (
                       <li key={r.slug} data-fan style={{ rotate: `${[-3, 2, -1.5, 3, -2][j % 5]}deg` }}>
                         <Link
                           href={{ pathname: "/comercios/[slug]", params: { slug: r.slug } }}

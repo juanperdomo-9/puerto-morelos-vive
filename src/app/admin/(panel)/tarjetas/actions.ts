@@ -45,7 +45,7 @@ export async function undoRedemption(cardId: string, redemptionId: string) {
   revalidatePath(`/admin/tarjetas/${cardId}`);
 }
 
-/** Cancels a card (stops working at restaurants) or brings it back */
+/** Cancels a card (stops working at partner places) or brings it back */
 export async function toggleCardVoid(cardId: string) {
   await requireAdmin();
   const [card] = await db.select().from(schema.cards).where(eq(schema.cards.id, cardId));

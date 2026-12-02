@@ -25,36 +25,36 @@ const SUFFIX = " (demo)";
 type Perk = [es: string, en: string, usd: number];
 const DEMO: { name: string; city: string; cat: string; tEs: string; tEn: string; gEs: string; gEn: string; perks: Perk[] }[] = [
   {
-    name: "Cocina del Muelle", city: "puerto-morelos", cat: "mariscos",
+    name: "Cocina del Muelle", city: "puerto-morelos", cat: "restaurantes",
     tEs: "Pescado del día frente al faro", tEn: "Catch of the day by the lighthouse",
     gEs: "Pide el ceviche de la casa y siéntate en la terraza al atardecer, cuando vuelven las lanchas.",
     gEn: "Order the house ceviche and grab a terrace table at sunset, when the boats come back.",
     perks: [["Postre gratis con la cena", "Free dessert with dinner", 8], ["2x1 en margaritas", "2-for-1 margaritas", 7]],
   },
   {
-    name: "El Comal de Doña Rosa", city: "puerto-morelos", cat: "mexicana",
-    tEs: "Antojitos yucatecos hechos a mano", tEn: "Handmade Yucatecan bites",
-    gEs: "Cochinita los domingos y salbutes todos los días. Ven con hambre.", gEn: "Cochinita on Sundays and salbutes every day. Come hungry.",
-    perks: [["10 % en toda la cuenta", "10% off the whole bill", 6], ["Agua fresca de cortesía", "Free agua fresca", 3], ["Postre de la casa", "House dessert", 4]],
+    name: "Arrecife Azul", city: "puerto-morelos", cat: "tours",
+    tEs: "Snorkel en el arrecife frente al muelle", tEn: "Snorkel the reef off the pier",
+    gEs: "Sal temprano, cuando el agua está más clara. Las tortugas aparecen casi siempre.", gEn: "Go early, when the water is clearest. Turtles show up almost every time.",
+    perks: [["10 % en la salida de snorkel", "10% off the snorkel trip", 6], ["Fotos submarinas de regalo", "Free underwater photos", 8]],
   },
   {
-    name: "Café Manglar", city: "cancun", cat: "cafe",
+    name: "Café Manglar", city: "cancun", cat: "cafes",
     tEs: "Café de Chiapas tostado en casa", tEn: "Chiapas coffee roasted in-house", gEs: "", gEn: "",
     perks: [["2x1 en cafés fríos", "2-for-1 iced coffees", 5]],
   },
   {
-    name: "Mezcal y Mar", city: "playa-del-carmen", cat: "bar",
+    name: "Mezcal y Mar", city: "playa-del-carmen", cat: "bares",
     tEs: "Mezcales de autor a una cuadra del mar", tEn: "Craft mezcal a block from the sea", gEs: "", gEn: "",
     perks: [["Degustación de bienvenida", "Welcome tasting", 10]],
   },
   {
-    name: "Jungla Verde", city: "tulum", cat: "saludable",
-    tEs: "Bowls y jugos entre la selva", tEn: "Bowls and juices in the jungle",
-    gEs: "Desayunos largos bajo una palapa, con fruta del día.", gEn: "Long breakfasts under a palapa, with the day's fruit.",
-    perks: [["Jugo verde de cortesía", "Free green juice", 5], ["15 % en desayunos", "15% off breakfast", 6]],
+    name: "Jungla Verde", city: "tulum", cat: "bienestar",
+    tEs: "Yoga y temazcal entre la selva", tEn: "Yoga and temazcal in the jungle",
+    gEs: "La clase de las 8 es la más tranquila; quédate al temazcal del atardecer.", gEn: "The 8 a.m. class is the calmest; stay for the sunset temazcal.",
+    perks: [["Clase de yoga de regalo", "Free yoga class", 15], ["15 % en temazcal", "15% off temazcal", 6]],
   },
   {
-    name: "Trattoria Sargazo", city: "tulum", cat: "internacional",
+    name: "Trattoria Sargazo", city: "tulum", cat: "restaurantes",
     tEs: "Pasta fresca con producto local", tEn: "Fresh pasta, local produce", gEs: "", gEn: "",
     perks: [],
   },

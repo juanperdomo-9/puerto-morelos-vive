@@ -10,7 +10,7 @@ export type AppHref = Parameters<typeof getPathname>[0]["href"];
 /** Absolute-path URL of an internal route in a given locale */
 export const localizedPath = (href: AppHref, locale: Locale) => getPathname({ href, locale });
 
-/** The site's default description, with the live price and the towns that have restaurants */
+/** The site's default description, with the live price and the towns that have partner places */
 export async function siteDescription(locale: Locale) {
   const [t, catalog, settings] = await Promise.all([getTranslations({ locale, namespace: "meta" }), getCatalog(locale), getPublicSettings()]);
   return t("description", { price: settings.priceMxn, places: catalog.businesses.length, zones: catalog.zones ?? t("zonesFallback") });

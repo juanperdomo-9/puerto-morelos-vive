@@ -7,7 +7,7 @@ import { routing, type Locale } from "@/i18n/routing";
 import { activateCard, checkAndRedeem, type RedeemResult } from "@/lib/cards";
 import { getPathname } from "@/i18n/navigation";
 
-/** Step 1 at the counter: is this the restaurant's PIN? (nothing stamped yet) */
+/** Step 1 at the counter: is this the business's PIN? (nothing stamped yet) */
 export async function verifyPin(token: string, offerId: string, pin: string): Promise<RedeemResult> {
   return checkAndRedeem(token, offerId, pin, false);
 }

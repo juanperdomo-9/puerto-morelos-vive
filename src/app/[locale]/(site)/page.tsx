@@ -49,7 +49,7 @@ export default async function HomePage() {
       slug: city.slug,
       name: city.name,
       emblem: CITY_EMBLEMS[city.slug] ?? "brujula",
-      restaurants: catalog.businesses
+      places: catalog.businesses
         .filter((b) => b.city.slug === city.slug)
         .map((b) => ({ slug: b.slug, name: b.name, perks: b.offers.length })),
     }));

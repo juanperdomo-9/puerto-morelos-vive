@@ -46,7 +46,7 @@ function useCoverSeen(code: string) {
 
 /**
  * The digital passport: cover → data page → stamp pages. Every perk is a
- * visa; using one hands the phone to the restaurant (PIN pad, then press
+ * visa; using one hands the phone to the business (PIN pad, then press
  * and hold to stamp). Fresh stamps show a live clock so a screenshot of an
  * old stamp is easy to spot.
  */

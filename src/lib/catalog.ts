@@ -108,7 +108,7 @@ export async function getCatalog(locale: Locale) {
   return {
     businesses: list,
     cities: liveCities,
-    /** Towns with restaurants as prose ("Puerto Morelos y Cancún"); null while there are none */
+    /** Towns with partner places as prose ("Puerto Morelos y Cancún"); null while there are none */
     zones: liveCities.length
       ? new Intl.ListFormat(locale === "es" ? "es-MX" : "en-US", { type: "conjunction" }).format(liveCities.map((c) => c.name))
       : null,

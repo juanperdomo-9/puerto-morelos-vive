@@ -75,7 +75,7 @@ async function drawBack(page: PDFPage, f: Fonts, x: number, y: number, card: { c
   page.drawText("Tu pasaporte", { x: tx, y: y + TRIM_H - 12 * MM, size: 12, font: f.display, color: C.ink });
   page.drawText("Escanéame para activarlo", { x: tx, y: y + TRIM_H - 18 * MM, size: 6.5, font: f.regular, color: C.ink });
   page.drawText("Your passport — scan to activate", { x: tx, y: y + TRIM_H - 22 * MM, size: 6.5, font: f.italic, color: C.ink });
-  page.drawText("Beneficios en restaurantes", { x: tx, y: y + TRIM_H - 29 * MM, size: 5.5, font: f.regular, color: C.muted });
+  page.drawText("Restaurantes, tours y más", { x: tx, y: y + TRIM_H - 29 * MM, size: 5.5, font: f.regular, color: C.muted });
   page.drawText("de la Riviera Maya", { x: tx, y: y + TRIM_H - 32 * MM, size: 5.5, font: f.regular, color: C.muted });
   page.drawText(card.code, { x: tx, y: y + 6 * MM, size: 8.5, font: f.mono, color: C.coral });
 }

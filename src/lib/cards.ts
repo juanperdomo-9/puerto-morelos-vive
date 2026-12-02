@@ -209,7 +209,7 @@ async function recentFailures(cardId: string) {
 const samePin = (a: string, b: string) => a.length === b.length && timingSafeEqual(Buffer.from(a), Buffer.from(b));
 
 /**
- * Checks the restaurant's PIN (and records the attempt). With `commit`
+ * Checks the business's PIN (and records the attempt). With `commit`
  * it also stamps the coupon, atomically: a coupon can be used once.
  */
 export async function checkAndRedeem(token: string, offerId: string, pin: string, commit: boolean): Promise<RedeemResult> {

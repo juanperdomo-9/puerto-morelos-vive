@@ -13,7 +13,7 @@ type Props = {
   priceUsd: number;
   totalUsd: number;
   places: number;
-  /** Towns with restaurants, as prose */
+  /** Towns with partner places, as prose */
   zones: string;
 };
 

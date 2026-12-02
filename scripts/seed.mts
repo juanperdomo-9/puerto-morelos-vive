@@ -24,16 +24,18 @@ const CITIES = [
   { slug: "tulum", nameEs: "Tulum", nameEn: "Tulum", sort: 4 },
 ];
 
-// For now the passport is restaurants only: categories are cuisine types
-// (exclusivity is one restaurant per cuisine and town). Editable in Ajustes.
+// Business types (exclusivity is one business per type and town). Editable in Ajustes.
 const CATEGORIES = [
-  { slug: "mariscos", nameEs: "Mariscos", nameEn: "Seafood", iconKey: "ola", sort: 1 },
-  { slug: "mexicana", nameEs: "Cocina mexicana", nameEn: "Mexican", iconKey: "plato", sort: 2 },
-  { slug: "internacional", nameEs: "Internacional", nameEn: "International", iconKey: "brujula", sort: 3 },
-  { slug: "cafe", nameEs: "Café y panadería", nameEn: "Café & bakery", iconKey: "taza", sort: 4 },
-  { slug: "bar", nameEs: "Bar y coctelería", nameEn: "Bar & cocktails", iconKey: "copa", sort: 5 },
-  { slug: "saludable", nameEs: "Saludable", nameEn: "Healthy", iconKey: "loto", sort: 6 },
+  { slug: "restaurantes", nameEs: "Restaurantes", nameEn: "Restaurants", iconKey: "plato", sort: 1 },
+  { slug: "cafes", nameEs: "Cafés", nameEn: "Cafés", iconKey: "taza", sort: 2 },
+  { slug: "bares", nameEs: "Bares", nameEn: "Bars", iconKey: "copa", sort: 3 },
+  { slug: "tours", nameEs: "Tours y actividades", nameEn: "Tours & activities", iconKey: "brujula", sort: 4 },
+  { slug: "bienestar", nameEs: "Bienestar", nameEn: "Wellness", iconKey: "loto", sort: 5 },
+  { slug: "tiendas", nameEs: "Tiendas", nameEn: "Shops", iconKey: "bolsa", sort: 6 },
 ];
+
+// An earlier version seeded cuisine types; they go unless a business already uses one
+const LEGACY_CATEGORIES = ["mariscos", "mexicana", "internacional", "cafe", "bar", "saludable"];
 
 const SETTINGS: { key: string; value: unknown }[] = [
   { key: "card_price_mxn", value: 199 },
@@ -44,6 +46,8 @@ const SETTINGS: { key: string; value: unknown }[] = [
 try {
   await db.insert(schema.cities).values(CITIES).onConflictDoNothing();
   await db.insert(schema.categories).values(CATEGORIES).onConflictDoNothing();
+  await sql`delete from categories c where c.slug in ${sql(LEGACY_CATEGORIES)}
+    and not exists (select 1 from businesses b where b.category_id = c.id)`;
   await db.insert(schema.settings).values(SETTINGS).onConflictDoNothing();
 
   const { ADMIN_EMAIL, ADMIN_NAME, ADMIN_PASSWORD } = process.env;

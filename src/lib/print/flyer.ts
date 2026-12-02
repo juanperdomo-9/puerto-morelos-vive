@@ -21,12 +21,12 @@ const COPY = {
     title: ["Vive la Riviera", "como local.", "Paga menos."],
     lead: (total: number, places: number, zones: string | null) =>
       `Una tarjeta con ${total > 0 ? `hasta USD ${total} en beneficios` : "beneficios"} en ${
-        places === 1 ? "un restaurante elegido" : places > 1 ? `${places} restaurantes elegidos` : "restaurantes elegidos"
+        places === 1 ? "un lugar elegido" : places > 1 ? `${places} lugares elegidos` : "lugares elegidos"
       } de ${zones ?? "la Riviera Maya"}.`,
     steps: [
       ["Compras tu pasaporte", "Escanea el código y paga en un minuto."],
-      ["Lo muestras", "En el restaurante abres tu pasaporte en el celular."],
-      ["Te lo sellan", "El restaurante lo marca con su PIN y listo."],
+      ["Lo muestras", "En cada lugar abres tu pasaporte en el celular."],
+      ["Te lo sellan", "El personal lo marca con su PIN y listo."],
     ],
     noExpiry: "No vence: lo usas hasta que se acaben los beneficios.",
     scan: "Escanea y cómpralo",
@@ -38,11 +38,11 @@ const COPY = {
     title: ["Live the Riviera", "like a local.", "Spend less."],
     lead: (total: number, places: number, zones: string | null) =>
       `One card with ${total > 0 ? `up to USD ${total} in perks` : "perks"} at ${
-        places === 1 ? "a hand-picked restaurant" : places > 1 ? `${places} hand-picked restaurants` : "hand-picked restaurants"
+        places === 1 ? "a hand-picked spot" : places > 1 ? `${places} hand-picked spots` : "hand-picked spots"
       } in ${zones ?? "the Riviera Maya"}.`,
     steps: [
       ["Get your passport", "Scan the code and pay in a minute."],
-      ["Show it", "At the restaurant, open your passport on your phone."],
+      ["Show it", "At each spot, open your passport on your phone."],
       ["Get stamped", "Staff confirm it with their PIN. Done."],
     ],
     noExpiry: "Never expires — use it until the perks run out.",

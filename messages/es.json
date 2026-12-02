@@ -2,12 +2,12 @@
   "meta": {
     "siteName": "Puerto Morelos Vive!",
     "defaultTitle": "Puerto Morelos Vive! · Tu pasaporte de descuentos en la Riviera Maya",
-    "description": "Una tarjeta de ${price} MXN con beneficios en {places, plural, one {un restaurante elegido} other {restaurantes elegidos}} de {zones}.",
+    "description": "Una tarjeta de ${price} MXN con beneficios en {places, plural, one {un lugar elegido} other {lugares elegidos}} de {zones}.",
     "zonesFallback": "la Riviera Maya",
-    "placesTitle": "Restaurantes adheridos",
-    "placesDescription": "Los restaurantes que recomendamos en la Riviera Maya, uno por tipo de cocina en cada zona, con beneficios exclusivos para ti.",
-    "joinTitle": "Suma tu restaurante",
-    "joinDescription": "Súmate gratis a Puerto Morelos Vive! y recibe turistas de hoteles y servicios de turismo. Un solo restaurante por tipo de cocina y zona.",
+    "placesTitle": "Lugares adheridos",
+    "placesDescription": "Restaurantes, cafés, bares, tours, bienestar y tiendas que recomendamos en la Riviera Maya, uno por rubro en cada zona, con beneficios exclusivos para ti.",
+    "joinTitle": "Suma tu negocio",
+    "joinDescription": "Súmate gratis a Puerto Morelos Vive! y recibe turistas de hoteles y servicios de turismo. Un solo negocio por rubro y zona.",
     "buyTitle": "Compra tu pasaporte",
     "buyDescription": "Compra tu pasaporte de descuentos en un minuto y recíbelo por WhatsApp.",
     "termsTitle": "Términos y condiciones",
@@ -29,9 +29,9 @@
     "mobileNav": "Navegación móvil"
   },
   "nav": {
-    "places": "Restaurantes",
+    "places": "Lugares",
     "how": "Cómo funciona",
-    "join": "Suma tu restaurante",
+    "join": "Suma tu negocio",
     "buy": "Comprar"
   },
   "lang": {
@@ -55,10 +55,10 @@
     "titleA": "Vive la Riviera",
     "titleB": "como local.",
     "titleHighlight": "Paga menos.",
-    "lead": "Una tarjeta, ${price} MXN. Adentro, {total, plural, =0 {beneficios} other {hasta USD # en beneficios}} en {places, plural, one {un restaurante elegido} other {restaurantes elegidos}} de {zones}. Cada vez que usas uno, te lo sellan.",
+    "lead": "Una tarjeta, ${price} MXN. Adentro, {total, plural, =0 {beneficios} other {hasta USD # en beneficios}} en {places, plural, one {un lugar elegido} other {lugares elegidos}} de {zones}. Cada vez que usas uno, te lo sellan.",
     "cta": "Quiero mi pasaporte",
     "price": "${price} MXN",
-    "secondary": "Ver restaurantes",
+    "secondary": "Ver lugares",
     "data": {
       "number": "Nº de pasaporte",
       "zone": "Zona",
@@ -80,7 +80,7 @@
       },
       "two": {
         "title": "Lo muestras",
-        "text": "En cada restaurante adherido abres tu pasaporte y eliges el beneficio."
+        "text": "En cada lugar adherido abres tu pasaporte y eliges el beneficio."
       },
       "three": {
         "title": "Te lo sellan",
@@ -110,14 +110,14 @@
     }
   },
   "joinBand": {
-    "title": "¿Tienes un restaurante?",
+    "title": "¿Tienes un negocio?",
     "titleAccent": "Sumarte no cuesta nada.",
     "points": {
-      "exclusive": "Un solo restaurante por tipo de cocina y zona: sin competencia directa.",
+      "exclusive": "Un solo negocio por rubro y zona: sin competencia directa.",
       "reach": "Te llevamos turistas desde hoteles y servicios de turismo.",
-      "choose": "Tú eliges los beneficios: 2x1, 10 %, un postre… puedes ofrecer más de uno."
+      "choose": "Tú eliges los beneficios: 2x1, 10 %, una clase de regalo… puedes ofrecer más de uno."
     },
-    "cta": "Quiero sumar mi restaurante"
+    "cta": "Quiero sumar mi negocio"
   },
   "soon": {
     "kicker": "Página en preparación",
@@ -137,15 +137,15 @@
     "privacy": "Privacidad"
   },
   "guide": {
-    "kicker": "Guía de restaurantes",
-    "title": "Dónde comer como local",
-    "intro": "Elegimos un solo restaurante por tipo de cocina en cada zona: los que le recomendaríamos a un amigo. Cada uno tiene beneficios para ti en tu pasaporte.",
+    "kicker": "Guía de lugares",
+    "title": "Dónde ir como local",
+    "intro": "Restaurantes, cafés, bares, tours, bienestar y tiendas: elegimos uno solo por rubro en cada zona, los que le recomendaríamos a un amigo. Cada uno tiene beneficios para ti en tu pasaporte.",
     "filterCity": "Zona",
-    "filterCategory": "Cocina",
+    "filterCategory": "Rubro",
     "all": "Todos",
     "allCities": "Todas",
-    "count": "{count, plural, =0 {Ningún restaurante} one {# restaurante} other {# restaurantes}}",
-    "empty": "Todavía no hay restaurantes aquí. Muy pronto vas a encontrar lugares nuevos.",
+    "count": "{count, plural, =0 {Ningún lugar} one {# lugar} other {# lugares}}",
+    "empty": "Todavía no hay lugares aquí. Muy pronto vas a encontrar nuevos.",
     "soonStamp": "Próximamente",
     "perk": "Tu beneficio",
     "morePerks": "+{count} más",
@@ -153,10 +153,10 @@
     "value": "≈ USD {value}",
     "ctaTitle": "Todos estos beneficios caben en un pasaporte.",
     "cta": "Quiero mi pasaporte",
-    "listTitle": "Restaurantes adheridos"
+    "listTitle": "Lugares adheridos"
   },
   "place": {
-    "back": "Todos los restaurantes",
+    "back": "Todos los lugares",
     "whyGo": "Por qué ir",
     "perksTitle": "Con tu pasaporte",
     "visa": "Visa",
@@ -164,7 +164,7 @@
     "validUntil": "Válido hasta el {date}",
     "noEnd": "Sin fecha de vencimiento",
     "howToUse": "Muestra tu pasaporte antes de pedir la cuenta: el comercio lo marca con su PIN y queda sellado.",
-    "noOffer": "Este restaurante está preparando sus beneficios. Vuelve pronto.",
+    "noOffer": "Este lugar está preparando sus beneficios. Vuelve pronto.",
     "visit": "Para visitarlo",
     "address": "Dirección",
     "directions": "Cómo llegar",
@@ -173,28 +173,28 @@
     "photoAlt": "{name}, foto {n}",
     "cta": "Quiero mi pasaporte",
     "more": "Más lugares en {city}",
-    "moreAll": "Más restaurantes elegidos"
+    "moreAll": "Más lugares elegidos"
   },
   "featured": {
     "kicker": "Algunos de los elegidos",
     "title": "Lugares que le recomendaríamos a un amigo",
-    "all": "Ver todos los restaurantes"
+    "all": "Ver todos los lugares"
   },
   "number": {
     "kicker": "Lo que llevas en el bolsillo",
-    "text": "en beneficios repartidos en {count, plural, one {# restaurante} other {# restaurantes}}, por ${price} MXN.",
-    "soon": "Los primeros restaurantes se están sumando. El pasaporte crece con cada uno: los beneficios nuevos aparecen solos en el tuyo."
+    "text": "en beneficios repartidos en {count, plural, one {# lugar} other {# lugares}}, por ${price} MXN.",
+    "soon": "Los primeros lugares se están sumando. El pasaporte crece con cada uno: los beneficios nuevos aparecen solos en el tuyo."
   },
   "faq": {
     "title": "Preguntas frecuentes",
     "items": [
       {
         "q": "¿Cómo recibo mi pasaporte?",
-        "a": "Al comprarlo online te llega un link a tu WhatsApp. Ese link es tu pasaporte: ábrelo en cualquier restaurante adherido. Si te lo dio tu hotel, escanea el QR de la tarjeta y regístrate con tu nombre y WhatsApp."
+        "a": "Al comprarlo online te llega un link a tu WhatsApp. Ese link es tu pasaporte: ábrelo en cualquier lugar adherido. Si te lo dio tu hotel, escanea el QR de la tarjeta y regístrate con tu nombre y WhatsApp."
       },
       {
         "q": "¿Cuántos beneficios puedo usar?",
-        "a": "Todos. Con un solo pasaporte usas cada beneficio de cada restaurante una vez, hasta que se te acaben. Algunos restaurantes tienen más de uno."
+        "a": "Todos. Con un solo pasaporte usas cada beneficio de cada lugar una vez, hasta que se te acaben. Algunos lugares tienen más de uno."
       },
       {
         "q": "¿Vence?",
@@ -202,20 +202,20 @@
       },
       {
         "q": "¿Sirve para varias personas?",
-        "a": "Sí. Los beneficios son para la mesa, según lo que diga cada uno. Si dice «un postre», es un postre; si dice «10 % en la cena», es para toda la cuenta."
+        "a": "Sí. Cada beneficio vale según lo que diga: si dice «un postre», es un postre; si dice «10 % en la cuenta», es para toda la cuenta; si dice «2x1 en la excursión», son dos lugares por uno."
       },
       {
         "q": "¿Qué pasa si pierdo el link?",
         "a": "Escríbenos por WhatsApp con tu nombre y te lo reenviamos. Tus sellos quedan guardados."
       },
       {
-        "q": "¿Aparecen restaurantes nuevos?",
-        "a": "Sí. Cuando un restaurante nuevo se suma, sus beneficios aparecen solos en tu pasaporte, aunque lo hayas comprado antes."
+        "q": "¿Se suman lugares nuevos?",
+        "a": "Sí. Cuando un lugar nuevo se suma, sus beneficios aparecen solos en tu pasaporte, aunque lo hayas comprado antes."
       }
     ]
   },
   "join": {
-    "kicker": "Para restaurantes",
+    "kicker": "Para negocios",
     "title": "Más turistas en tu puerta, sin pagar nada",
     "intro": "Puerto Morelos Vive! es un pasaporte de descuentos que llega a los turistas a través de hoteles, servicios de turismo y comunidad local. Tú ofreces uno o más beneficios; nosotros te llevamos gente.",
     "stepsTitle": "Cómo es sumarse",
@@ -226,18 +226,18 @@
       },
       {
         "title": "Eliges el beneficio",
-        "text": "Un 2x1, un 10 %, un postre: lo decides tú. Te damos un PIN de 4 dígitos."
+        "text": "Un 2x1, un 10 %, una clase de regalo: lo decides tú. Te damos un PIN de 4 dígitos."
       },
       {
         "title": "Sellas y recibes turistas",
         "text": "Cuando alguien usa tu beneficio, lo marcas con tu PIN en su celular. Listo."
       }
     ],
-    "formTitle": "Quiero sumar mi restaurante",
+    "formTitle": "Quiero sumar mi negocio",
     "formIntro": "Déjanos tus datos y te escribimos en los próximos días.",
-    "businessName": "Nombre del restaurante",
-    "category": "Tipo de cocina",
-    "categoryPlaceholder": "Mariscos, tacos, italiana…",
+    "businessName": "Nombre del negocio",
+    "category": "Rubro",
+    "categoryPlaceholder": "Restaurante, buceo, spa, tienda…",
     "city": "Zona",
     "choose": "Elige una zona",
     "contactName": "Tu nombre",
@@ -246,7 +246,7 @@
     "email": "Email",
     "optional": "opcional",
     "offer": "¿Qué beneficios ofrecerías?",
-    "offerPlaceholder": "Ej.: postre gratis con la cena, 2x1 en margaritas",
+    "offerPlaceholder": "Ej.: postre gratis con la cena, 10 % en una salida de buceo",
     "message": "¿Algo más que quieras contarnos?",
     "consent": "Al enviar aceptas que te contactemos por WhatsApp o email. Más info en el <link>aviso de privacidad</link>.",
     "submit": "Enviar solicitud",
@@ -335,10 +335,10 @@
   "journey": {
     "kicker": "El viaje del pasaporte",
     "title": "De Cancún a Tulum, un sello a la vez",
-    "intro": "Sigue la costa: en cada parada te espera un sello y los restaurantes que elegimos para ti.",
+    "intro": "Sigue la costa: en cada parada te espera un sello y los lugares que elegimos para ti.",
     "introSoon": "Sigue la costa: hoy el pasaporte arranca en {zones} y las demás paradas se suman muy pronto. En cada una te espera un sello.",
-    "introNone": "Sigue la costa: en cada parada te va a esperar un sello y los restaurantes que elegimos para ti. Los primeros se suman muy pronto.",
-    "places": "{count, plural, =0 {Restaurantes en camino} one {# restaurante} other {# restaurantes}}",
+    "introNone": "Sigue la costa: en cada parada te va a esperar un sello y los lugares que elegimos para ti. Los primeros se suman muy pronto.",
+    "places": "{count, plural, =0 {Lugares en camino} one {# lugar} other {# lugares}}",
     "stampIt": "Sellar {city}",
     "stamped": "{city} sellado",
     "progress": "{count} de {total} sellos",
@@ -371,9 +371,9 @@
     "directions": "Cómo llegar",
     "close": "Cerrar",
     "useIt": "Cupón utilizado",
-    "handOver": "Entrégale el celular al restaurante",
-    "handOverText": "El restaurante escribe su PIN para sellar este beneficio.",
-    "pinLabel": "PIN del restaurante",
+    "handOver": "Entrégale el celular al personal",
+    "handOverText": "El personal escribe el PIN del negocio para sellar este beneficio.",
+    "pinLabel": "PIN del negocio",
     "pinDigit": "Dígito {n}",
     "delete": "Borrar",
     "checking": "Verificando…",
@@ -436,8 +436,8 @@
     "item": "Pasaporte Puerto Morelos Vive!",
     "holderPreview": "Titular",
     "holderPlaceholder": "Tu nombre aquí",
-    "perks": "{total, plural, =0 {Beneficios en restaurantes elegidos} other {Hasta USD # en beneficios}}",
-    "places": "{count, plural, =0 {Restaurantes elegidos} one {# restaurante} other {# restaurantes}} en {zones}",
+    "perks": "{total, plural, =0 {Beneficios en lugares elegidos} other {Hasta USD # en beneficios}}",
+    "places": "{count, plural, =0 {Lugares elegidos} one {# lugar} other {# lugares}} en {zones}",
     "noExpiry": "No vence: lo usas hasta que se acaben los beneficios",
     "total": "Total",
     "closedTitle": "La compra online se habilita muy pronto",
@@ -455,7 +455,7 @@
   },
   "purchase": {
     "okTitle": "¡Listo, {name}! Tu pasaporte ya es tuyo",
-    "okText": "Guárdalo en tu WhatsApp para tenerlo a mano en cada restaurante.",
+    "okText": "Guárdalo en tu WhatsApp para tenerlo a mano en cada lugar.",
     "open": "Abrir mi pasaporte",
     "save": "Guardar en mi WhatsApp",
     "saveText": "Mi pasaporte Puerto Morelos Vive!: {url}",

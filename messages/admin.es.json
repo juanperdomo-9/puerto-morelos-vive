@@ -234,7 +234,7 @@
       "copied": "¡Copiado!",
       "open": "Abrir tarjeta",
       "sendWhatsapp": "Enviar por WhatsApp",
-      "sendMessage": "¡Hola {name}! Este es tu pasaporte Puerto Morelos Vive!: {url} — Guárdalo y muéstralo en cada restaurante.",
+      "sendMessage": "¡Hola {name}! Este es tu pasaporte Puerto Morelos Vive!: {url} — Guárdalo y muéstralo en cada lugar adherido.",
       "noWhatsapp": "Esta tarjeta no tiene WhatsApp cargado.",
       "redemptions": "Sellos",
       "noRedemptions": "Todavía no usó ningún beneficio.",
@@ -242,7 +242,7 @@
       "undone": "Desmarcado",
       "undoConfirm": "¿Desmarcar este sello? El beneficio vuelve a quedar disponible.",
       "void": "Anular tarjeta",
-      "voidHint": "Deja de funcionar en los restaurantes. Se puede reactivar.",
+      "voidHint": "Deja de funcionar en los comercios. Se puede reactivar.",
       "reactivate": "Reactivar tarjeta",
       "activatedAt": "Activada el {date}",
       "notActivated": "Todavía nadie la registró."

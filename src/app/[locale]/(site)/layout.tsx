@@ -8,7 +8,7 @@ import { Preloader } from "@/components/motion/Preloader";
 /**
  * The public site: header, footer, intro, smooth scroll and the itinerary
  * pointer. The card (/tarjeta) lives outside this group on purpose: it has
- * to be fast and quiet at a restaurant's counter.
+ * to be fast and quiet at a business counter.
  */
 export default async function SiteLayout({ children }: { children: React.ReactNode }) {
   const t = await getTranslations("a11y");
