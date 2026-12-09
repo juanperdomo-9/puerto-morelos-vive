@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
   experimental: {
     // Business photos are resized in the browser first; this leaves room for a few at once
     serverActions: { bodySizeLimit: "6mb" },
+    // Build hosts report dozens of CPUs (Render: 39) and every build worker queries
+    // the database; Supabase's free pooler only serves a few at once, so keep it small
+    cpus: 2,
+    staticGenerationMaxConcurrency: 4,
+    staticGenerationRetryCount: 2,
   },
   turbopack: {
     rules: {
