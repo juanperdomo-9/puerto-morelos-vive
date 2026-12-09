@@ -9,7 +9,9 @@ if (!url) throw new Error("DATABASE_URL is not set");
 // Reuse one pool across dev hot reloads
 const globalForDb = globalThis as unknown as { pmvSql?: ReturnType<typeof postgres> };
 
-// prepare:false is required by Supabase's transaction pooler (port 6543).
+// Use Supabase's session pooler (port 5432). The transaction pooler (6543)
+// mishandles queries pipelined on one connection, which postgres-js does when
+// several run at once, and they hang. prepare:false keeps either pooler working.
 // The pooler and the network in between drop idle connections without telling
 // the client, and a query sent down a dead socket hangs (and every query queued
 // behind it). So idle connections close early, all of them are recycled, and a

@@ -15,7 +15,7 @@ services:
       - key: NEXT_PUBLIC_SITE_URL
         sync: false # e.g. https://puerto-morelos-vive.onrender.com
       - key: DATABASE_URL
-        sync: false # Supabase transaction pooler (port 6543)
+        sync: false # Supabase session pooler (port 5432): the transaction pooler (6543) hangs on pipelined queries
       - key: DIRECT_URL
         sync: false # Supabase direct connection, used by migrations
       - key: SESSION_SECRET
